@@ -1,0 +1,92 @@
+version: 2
+
+sources:
+  - name: employee_productivity_engagement
+    database: SNOWFLAKE_LEARNING_DB
+    schema: EMPLOYEE_PRODUCTIVITY_ENGAGEMENT
+    tables:
+      - name: attendance
+      - name: employees
+      - name: performance_reviews
+      - name: project_assignments
+      - name: surveys
+      - name: timesheets
+      - name: project_metadata
+
+models:
+  - name: stg_attendance
+    description: "Staging model for employee attendance records"
+    columns:
+      - name: employee_id
+        tests:
+          - not_null
+      - name: attendance_date
+        tests:
+          - not_null
+      - name: attendance_status
+
+  - name: stg_employees
+    description: "Staging model for employee master data"
+    columns:
+      - name: employee_id
+        tests:
+          - unique
+          - not_null
+      - name: name
+      - name: department
+      - name: role
+
+  - name: stg_performance_reviews
+    description: "Staging model for performance reviews"
+    columns:
+      - name: employee_id
+        tests:
+          - not_null
+      - name: review_period
+        tests:
+          - not_null
+      - name: performance_score
+      - name: review_notes
+
+  - name: stg_project_assignments
+    description: "Staging model for project assignments"
+    columns:
+      - name: employee_id
+        tests:
+          - not_null
+      - name: project_code
+        tests:
+          - not_null
+      - name: start_date
+      - name: end_date
+
+  - name: stg_surveys
+    description: "Staging model for employee engagement surveys"
+    columns:
+      - name: employee_id
+        tests:
+          - not_null
+      - name: survey_date
+      - name: engagement_score
+      - name: feedback_text
+
+  - name: stg_timesheets
+    description: "Staging model for daily timesheet logs"
+    columns:
+      - name: employee_id
+        tests:
+          - not_null
+      - name: log_date
+      - name: project_code
+      - name: task_type
+      - name: hours_logged
+
+  - name: stg_project_metadata
+    description: "Staging model for project metadata including client and name"
+    columns:
+      - name: project_code
+        tests:
+          - unique
+          - not_null
+      - name: project_name
+      - name: client_name

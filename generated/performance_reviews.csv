@@ -1,0 +1,601 @@
+employee_id,review_period,performance_score,review_notes
+E001,Q1-2025,5,Acts as a role model for peers across teams.
+E001,Q2-2025,3,Adheres to processes but needs to improve adaptability.
+E001,H1-2025,1,Lacks initiative and often misses deadlines.
+E002,Q1-2025,5,Trusted to handle critical and high-impact tasks independently.
+E002,Q2-2025,5,Exhibits a strong sense of ownership and accountability.
+E002,H1-2025,5,Communicates clearly and influences team success.
+E003,Q1-2025,3,Punctual and dependable but lacks initiative.
+E003,Q2-2025,4,Collaborates well and supports team objectives.
+E003,H1-2025,5,Communicates clearly and influences team success.
+E004,Q1-2025,4,Consistently delivers quality work with minimal supervision.
+E004,Q2-2025,1,Often unaware of project goals or timelines.
+E004,H1-2025,5,Exhibits a strong sense of ownership and accountability.
+E005,Q1-2025,1,Lacks attention to detail and accuracy.
+E005,Q2-2025,1,Disrupts team workflow due to unreliability.
+E005,H1-2025,3,Participates in team discussions but rarely takes the lead.
+E006,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E006,Q2-2025,5,Drives innovation and continuously seeks improvement.
+E006,H1-2025,5,Shows exceptional performance and reliability.
+E007,Q1-2025,5,Drives innovation and continuously seeks improvement.
+E007,Q2-2025,3,Needs occasional guidance on complex tasks.
+E007,H1-2025,2,Often delays task completion and follow-through.
+E008,Q1-2025,1,Lacks initiative and often misses deadlines.
+E008,Q2-2025,2,Improvement needed in meeting quality standards.
+E008,H1-2025,2,Often delays task completion and follow-through.
+E009,Q1-2025,4,Takes ownership of tasks and meets goals.
+E009,Q2-2025,4,Demonstrates solid leadership potential.
+E009,H1-2025,1,Fails to meet basic job expectations.
+E010,Q1-2025,2,Shows limited problem-solving initiative.
+E010,Q2-2025,1,Fails to act on feedback or show improvement.
+E010,H1-2025,1,Requires close supervision and follow-ups.
+E011,Q1-2025,5,Exhibits a strong sense of ownership and accountability.
+E011,Q2-2025,5,Drives innovation and continuously seeks improvement.
+E011,H1-2025,3,Adheres to processes but needs to improve adaptability.
+E012,Q1-2025,3,Needs occasional guidance on complex tasks.
+E012,Q2-2025,3,Requires moderate support in planning and execution.
+E012,H1-2025,1,Lacks attention to detail and accuracy.
+E013,Q1-2025,1,Needs a performance improvement plan and close mentoring.
+E013,Q2-2025,2,Shows limited problem-solving initiative.
+E013,H1-2025,5,Consistently exceeds expectations in all areas.
+E014,Q1-2025,2,Improvement needed in meeting quality standards.
+E014,Q2-2025,4,Demonstrates solid leadership potential.
+E014,H1-2025,4,Responds well to feedback and adapts quickly.
+E015,Q1-2025,3,Occasionally misses details in deliverables.
+E015,Q2-2025,3,Good team player but lacks consistency under pressure.
+E015,H1-2025,4,Demonstrates solid leadership potential.
+E016,Q1-2025,3,Punctual and dependable but lacks initiative.
+E016,Q2-2025,1,Fails to act on feedback or show improvement.
+E016,H1-2025,3,Requires moderate support in planning and execution.
+E017,Q1-2025,3,Requires moderate support in planning and execution.
+E017,Q2-2025,4,Takes ownership of tasks and meets goals.
+E017,H1-2025,3,Should focus on improving time management.
+E018,Q1-2025,2,Below expectations in several areas.
+E018,Q2-2025,2,Requires regular supervision and support.
+E018,H1-2025,2,Struggles with workload prioritization.
+E019,Q1-2025,4,Very dependable and proactive.
+E019,Q2-2025,1,Does not show adequate engagement with tasks.
+E019,H1-2025,5,Consistently exceeds expectations in all areas.
+E020,Q1-2025,3,Completes assigned tasks but lacks proactive engagement.
+E020,Q2-2025,2,Often delays task completion and follow-through.
+E020,H1-2025,2,Improvement needed in meeting quality standards.
+E021,Q1-2025,2,Below expectations in several areas.
+E021,Q2-2025,3,Participates in team discussions but rarely takes the lead.
+E021,H1-2025,3,Participates in team discussions but rarely takes the lead.
+E022,Q1-2025,2,Performance has been inconsistent this period.
+E022,Q2-2025,1,Needs a performance improvement plan and close mentoring.
+E022,H1-2025,2,Struggles with workload prioritization.
+E023,Q1-2025,4,Collaborates well and supports team objectives.
+E023,Q2-2025,5,Consistently exceeds expectations in all areas.
+E023,H1-2025,4,Meets deadlines with consistent quality and focus.
+E024,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E024,Q2-2025,4,Very dependable and proactive.
+E024,H1-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E025,Q1-2025,2,Below expectations in several areas.
+E025,Q2-2025,1,Lacks initiative and often misses deadlines.
+E025,H1-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E026,Q1-2025,1,Fails to act on feedback or show improvement.
+E026,Q2-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E026,H1-2025,4,Very dependable and proactive.
+E027,Q1-2025,4,Meets deadlines with consistent quality and focus.
+E027,Q2-2025,2,Struggles with workload prioritization.
+E027,H1-2025,1,Does not show adequate engagement with tasks.
+E028,Q1-2025,4,Frequently exceeds performance expectations.
+E028,Q2-2025,1,Often unaware of project goals or timelines.
+E028,H1-2025,2,Needs to improve communication with peers.
+E029,Q1-2025,1,Fails to act on feedback or show improvement.
+E029,Q2-2025,2,Improvement needed in meeting quality standards.
+E029,H1-2025,3,Good team player but lacks consistency under pressure.
+E030,Q1-2025,2,Rarely contributes ideas or suggestions in team settings.
+E030,Q2-2025,2,Needs to improve communication with peers.
+E030,H1-2025,2,Needs to improve communication with peers.
+E031,Q1-2025,4,Responds well to feedback and adapts quickly.
+E031,Q2-2025,1,Disrupts team workflow due to unreliability.
+E031,H1-2025,1,Disrupts team workflow due to unreliability.
+E032,Q1-2025,1,Needs a performance improvement plan and close mentoring.
+E032,Q2-2025,1,Often unaware of project goals or timelines.
+E032,H1-2025,1,Disrupts team workflow due to unreliability.
+E033,Q1-2025,3,Should focus on improving time management.
+E033,Q2-2025,1,Frequently demonstrates poor communication skills.
+E033,H1-2025,3,Meets expectations in most areas.
+E034,Q1-2025,1,Disrupts team workflow due to unreliability.
+E034,Q2-2025,1,Often unaware of project goals or timelines.
+E034,H1-2025,3,Completes assigned tasks but lacks proactive engagement.
+E035,Q1-2025,5,Drives innovation and continuously seeks improvement.
+E035,Q2-2025,4,Shows strong communication and technical skills.
+E035,H1-2025,5,Shows exceptional performance and reliability.
+E036,Q1-2025,2,Needs frequent reminders to stay on track.
+E036,Q2-2025,4,Responds well to feedback and adapts quickly.
+E036,H1-2025,3,Completes assigned tasks but lacks proactive engagement.
+E037,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E037,Q2-2025,5,Demonstrates outstanding leadership and initiative.
+E037,H1-2025,3,Reliable performance with some room for improvement.
+E038,Q1-2025,2,Performance has been inconsistent this period.
+E038,Q2-2025,2,Below expectations in several areas.
+E038,H1-2025,5,Communicates clearly and influences team success.
+E039,Q1-2025,2,Lacks confidence in handling new responsibilities.
+E039,Q2-2025,5,Trusted to handle critical and high-impact tasks independently.
+E039,H1-2025,1,Often unaware of project goals or timelines.
+E040,Q1-2025,4,Responds well to feedback and adapts quickly.
+E040,Q2-2025,5,Consistently exceeds expectations in all areas.
+E040,H1-2025,2,Improvement needed in meeting quality standards.
+E041,Q1-2025,3,Reliable performance with some room for improvement.
+E041,Q2-2025,1,Fails to act on feedback or show improvement.
+E041,H1-2025,1,Fails to meet basic job expectations.
+E042,Q1-2025,5,Consistently exceeds expectations in all areas.
+E042,Q2-2025,3,Delivers satisfactory results with standard effort.
+E042,H1-2025,5,Continually delivers high-quality work ahead of deadlines.
+E043,Q1-2025,3,Requires moderate support in planning and execution.
+E043,Q2-2025,4,Engaged in work and actively supports team success.
+E043,H1-2025,5,Demonstrates outstanding leadership and initiative.
+E044,Q1-2025,1,Often unaware of project goals or timelines.
+E044,Q2-2025,2,Lacks confidence in handling new responsibilities.
+E044,H1-2025,5,Acts as a role model for peers across teams.
+E045,Q1-2025,4,Very dependable and proactive.
+E045,Q2-2025,2,Improvement needed in meeting quality standards.
+E045,H1-2025,5,Exhibits a strong sense of ownership and accountability.
+E046,Q1-2025,1,Disrupts team workflow due to unreliability.
+E046,Q2-2025,1,Fails to meet basic job expectations.
+E046,H1-2025,5,Consistently exceeds expectations in all areas.
+E047,Q1-2025,3,Meets expectations in most areas.
+E047,Q2-2025,1,Underperforming in key areas of responsibility.
+E047,H1-2025,2,Requires regular supervision and support.
+E048,Q1-2025,3,Requires moderate support in planning and execution.
+E048,Q2-2025,2,Improvement needed in meeting quality standards.
+E048,H1-2025,3,Requires moderate support in planning and execution.
+E049,Q1-2025,3,Should focus on improving time management.
+E049,Q2-2025,5,Frequently goes above and beyond role expectations.
+E049,H1-2025,3,Occasionally misses details in deliverables.
+E050,Q1-2025,2,Improvement needed in meeting quality standards.
+E050,Q2-2025,4,Shows strong communication and technical skills.
+E050,H1-2025,4,Frequently exceeds performance expectations.
+E051,Q1-2025,5,Excels in teamwork and problem-solving.
+E051,Q2-2025,1,Struggles significantly with team collaboration.
+E051,H1-2025,5,Frequently goes above and beyond role expectations.
+E052,Q1-2025,1,Fails to meet basic job expectations.
+E052,Q2-2025,1,Requires close supervision and follow-ups.
+E052,H1-2025,2,Rarely contributes ideas or suggestions in team settings.
+E053,Q1-2025,1,Frequently demonstrates poor communication skills.
+E053,Q2-2025,3,Completes assigned tasks but lacks proactive engagement.
+E053,H1-2025,4,Consistently delivers quality work with minimal supervision.
+E054,Q1-2025,3,Reliable performance with some room for improvement.
+E054,Q2-2025,3,Needs occasional guidance on complex tasks.
+E054,H1-2025,5,Acts as a role model for peers across teams.
+E055,Q1-2025,5,Exhibits a strong sense of ownership and accountability.
+E055,Q2-2025,5,Proactively identifies and solves complex issues.
+E055,H1-2025,1,Struggles significantly with team collaboration.
+E056,Q1-2025,1,Frequently demonstrates poor communication skills.
+E056,Q2-2025,3,Needs occasional guidance on complex tasks.
+E056,H1-2025,2,Improvement needed in meeting quality standards.
+E057,Q1-2025,5,Consistently exceeds expectations in all areas.
+E057,Q2-2025,3,Reliable performance with some room for improvement.
+E057,H1-2025,5,Proactively identifies and solves complex issues.
+E058,Q1-2025,2,Tends to avoid ownership of assigned work.
+E058,Q2-2025,5,Drives innovation and continuously seeks improvement.
+E058,H1-2025,1,Struggles significantly with team collaboration.
+E059,Q1-2025,4,Meets deadlines with consistent quality and focus.
+E059,Q2-2025,1,Often unaware of project goals or timelines.
+E059,H1-2025,4,Frequently exceeds performance expectations.
+E060,Q1-2025,2,Requires regular supervision and support.
+E060,Q2-2025,5,Acts as a role model for peers across teams.
+E060,H1-2025,4,Takes ownership of tasks and meets goals.
+E061,Q1-2025,1,Frequently demonstrates poor communication skills.
+E061,Q2-2025,5,Excels in teamwork and problem-solving.
+E061,H1-2025,4,Very dependable and proactive.
+E062,Q1-2025,1,Does not show adequate engagement with tasks.
+E062,Q2-2025,5,Consistently exceeds expectations in all areas.
+E062,H1-2025,5,Exhibits a strong sense of ownership and accountability.
+E063,Q1-2025,1,Frequently demonstrates poor communication skills.
+E063,Q2-2025,5,Trusted to handle critical and high-impact tasks independently.
+E063,H1-2025,5,Excels in teamwork and problem-solving.
+E064,Q1-2025,4,Demonstrates solid leadership potential.
+E064,Q2-2025,2,Shows limited problem-solving initiative.
+E064,H1-2025,5,Trusted to handle critical and high-impact tasks independently.
+E065,Q1-2025,3,Punctual and dependable but lacks initiative.
+E065,Q2-2025,1,Disrupts team workflow due to unreliability.
+E065,H1-2025,5,Consistently exceeds expectations in all areas.
+E066,Q1-2025,1,Fails to act on feedback or show improvement.
+E066,Q2-2025,1,Frequently demonstrates poor communication skills.
+E066,H1-2025,1,Requires close supervision and follow-ups.
+E067,Q1-2025,3,Completes assigned tasks but lacks proactive engagement.
+E067,Q2-2025,1,Fails to meet basic job expectations.
+E067,H1-2025,4,Very dependable and proactive.
+E068,Q1-2025,2,Often delays task completion and follow-through.
+E068,Q2-2025,2,Lacks confidence in handling new responsibilities.
+E068,H1-2025,5,Excels in teamwork and problem-solving.
+E069,Q1-2025,2,Needs to improve communication with peers.
+E069,Q2-2025,4,Engaged in work and actively supports team success.
+E069,H1-2025,3,Needs occasional guidance on complex tasks.
+E070,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E070,Q2-2025,4,Takes ownership of tasks and meets goals.
+E070,H1-2025,3,Good team player but lacks consistency under pressure.
+E071,Q1-2025,3,Meets expectations in most areas.
+E071,Q2-2025,2,Tends to avoid ownership of assigned work.
+E071,H1-2025,1,Fails to meet basic job expectations.
+E072,Q1-2025,2,Below expectations in several areas.
+E072,Q2-2025,1,Lacks attention to detail and accuracy.
+E072,H1-2025,2,Shows limited problem-solving initiative.
+E073,Q1-2025,4,Shows strong communication and technical skills.
+E073,Q2-2025,1,Disrupts team workflow due to unreliability.
+E073,H1-2025,1,Underperforming in key areas of responsibility.
+E074,Q1-2025,2,Below expectations in several areas.
+E074,Q2-2025,4,Engaged in work and actively supports team success.
+E074,H1-2025,5,Drives innovation and continuously seeks improvement.
+E075,Q1-2025,3,Needs occasional guidance on complex tasks.
+E075,Q2-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E075,H1-2025,4,Collaborates well and supports team objectives.
+E076,Q1-2025,4,Frequently exceeds performance expectations.
+E076,Q2-2025,2,Below expectations in several areas.
+E076,H1-2025,4,Takes ownership of tasks and meets goals.
+E077,Q1-2025,5,Excels in teamwork and problem-solving.
+E077,Q2-2025,4,Frequently exceeds performance expectations.
+E077,H1-2025,1,Requires close supervision and follow-ups.
+E078,Q1-2025,1,Disrupts team workflow due to unreliability.
+E078,Q2-2025,2,Requires regular supervision and support.
+E078,H1-2025,5,Exhibits a strong sense of ownership and accountability.
+E079,Q1-2025,4,Responds well to feedback and adapts quickly.
+E079,Q2-2025,4,Very dependable and proactive.
+E079,H1-2025,4,Consistently delivers quality work with minimal supervision.
+E080,Q1-2025,2,Improvement needed in meeting quality standards.
+E080,Q2-2025,2,Lacks confidence in handling new responsibilities.
+E080,H1-2025,2,Struggles with workload prioritization.
+E081,Q1-2025,1,Requires close supervision and follow-ups.
+E081,Q2-2025,5,Consistently exceeds expectations in all areas.
+E081,H1-2025,1,Fails to act on feedback or show improvement.
+E082,Q1-2025,5,Demonstrates outstanding leadership and initiative.
+E082,Q2-2025,4,Takes ownership of tasks and meets goals.
+E082,H1-2025,5,Frequently goes above and beyond role expectations.
+E083,Q1-2025,3,Delivers satisfactory results with standard effort.
+E083,Q2-2025,4,Responds well to feedback and adapts quickly.
+E083,H1-2025,5,Proactively identifies and solves complex issues.
+E084,Q1-2025,1,Disrupts team workflow due to unreliability.
+E084,Q2-2025,5,Excels in teamwork and problem-solving.
+E084,H1-2025,5,Excels in teamwork and problem-solving.
+E085,Q1-2025,1,Does not show adequate engagement with tasks.
+E085,Q2-2025,2,Rarely contributes ideas or suggestions in team settings.
+E085,H1-2025,5,Continually delivers high-quality work ahead of deadlines.
+E086,Q1-2025,5,Communicates clearly and influences team success.
+E086,Q2-2025,5,Demonstrates outstanding leadership and initiative.
+E086,H1-2025,3,Reliable performance with some room for improvement.
+E087,Q1-2025,3,Requires moderate support in planning and execution.
+E087,Q2-2025,4,Takes ownership of tasks and meets goals.
+E087,H1-2025,3,Completes assigned tasks but lacks proactive engagement.
+E088,Q1-2025,1,Disrupts team workflow due to unreliability.
+E088,Q2-2025,5,Demonstrates outstanding leadership and initiative.
+E088,H1-2025,5,Continually delivers high-quality work ahead of deadlines.
+E089,Q1-2025,1,Fails to act on feedback or show improvement.
+E089,Q2-2025,2,Performance has been inconsistent this period.
+E089,H1-2025,5,Consistently exceeds expectations in all areas.
+E090,Q1-2025,3,Completes assigned tasks but lacks proactive engagement.
+E090,Q2-2025,2,Requires regular supervision and support.
+E090,H1-2025,3,Participates in team discussions but rarely takes the lead.
+E091,Q1-2025,2,Lacks confidence in handling new responsibilities.
+E091,Q2-2025,5,Communicates clearly and influences team success.
+E091,H1-2025,2,Lacks confidence in handling new responsibilities.
+E092,Q1-2025,4,Takes ownership of tasks and meets goals.
+E092,Q2-2025,3,Completes assigned tasks but lacks proactive engagement.
+E092,H1-2025,3,Punctual and dependable but lacks initiative.
+E093,Q1-2025,5,Drives innovation and continuously seeks improvement.
+E093,Q2-2025,4,Meets deadlines with consistent quality and focus.
+E093,H1-2025,1,Requires close supervision and follow-ups.
+E094,Q1-2025,4,Takes ownership of tasks and meets goals.
+E094,Q2-2025,4,Responds well to feedback and adapts quickly.
+E094,H1-2025,4,Shows strong communication and technical skills.
+E095,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E095,Q2-2025,2,Improvement needed in meeting quality standards.
+E095,H1-2025,1,Underperforming in key areas of responsibility.
+E096,Q1-2025,2,Needs frequent reminders to stay on track.
+E096,Q2-2025,1,Often unaware of project goals or timelines.
+E096,H1-2025,2,Below expectations in several areas.
+E097,Q1-2025,1,Fails to meet basic job expectations.
+E097,Q2-2025,1,Lacks initiative and often misses deadlines.
+E097,H1-2025,4,Shows strong communication and technical skills.
+E098,Q1-2025,5,Excels in teamwork and problem-solving.
+E098,Q2-2025,3,Participates in team discussions but rarely takes the lead.
+E098,H1-2025,1,Requires close supervision and follow-ups.
+E099,Q1-2025,2,Performance has been inconsistent this period.
+E099,Q2-2025,1,Often unaware of project goals or timelines.
+E099,H1-2025,3,Meets expectations in most areas.
+E100,Q1-2025,2,Lacks confidence in handling new responsibilities.
+E100,Q2-2025,1,Underperforming in key areas of responsibility.
+E100,H1-2025,3,Good team player but lacks consistency under pressure.
+E101,Q1-2025,4,Takes ownership of tasks and meets goals.
+E101,Q2-2025,4,Demonstrates solid leadership potential.
+E101,H1-2025,2,Performance has been inconsistent this period.
+E102,Q1-2025,5,Acts as a role model for peers across teams.
+E102,Q2-2025,5,Acts as a role model for peers across teams.
+E102,H1-2025,1,Fails to meet basic job expectations.
+E103,Q1-2025,4,Shows strong communication and technical skills.
+E103,Q2-2025,2,Lacks confidence in handling new responsibilities.
+E103,H1-2025,4,Often contributes helpful suggestions in team discussions.
+E104,Q1-2025,4,Frequently exceeds performance expectations.
+E104,Q2-2025,2,Requires regular supervision and support.
+E104,H1-2025,4,Takes ownership of tasks and meets goals.
+E105,Q1-2025,1,Underperforming in key areas of responsibility.
+E105,Q2-2025,5,Acts as a role model for peers across teams.
+E105,H1-2025,2,Shows limited problem-solving initiative.
+E106,Q1-2025,1,Struggles significantly with team collaboration.
+E106,Q2-2025,3,Requires moderate support in planning and execution.
+E106,H1-2025,1,Disrupts team workflow due to unreliability.
+E107,Q1-2025,2,Below expectations in several areas.
+E107,Q2-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E107,H1-2025,3,Participates in team discussions but rarely takes the lead.
+E108,Q1-2025,1,Fails to meet basic job expectations.
+E108,Q2-2025,1,Underperforming in key areas of responsibility.
+E108,H1-2025,4,Frequently exceeds performance expectations.
+E109,Q1-2025,3,Requires moderate support in planning and execution.
+E109,Q2-2025,1,Fails to meet basic job expectations.
+E109,H1-2025,3,Punctual and dependable but lacks initiative.
+E110,Q1-2025,2,Improvement needed in meeting quality standards.
+E110,Q2-2025,5,Demonstrates outstanding leadership and initiative.
+E110,H1-2025,3,Completes assigned tasks but lacks proactive engagement.
+E111,Q1-2025,2,Below expectations in several areas.
+E111,Q2-2025,1,Underperforming in key areas of responsibility.
+E111,H1-2025,1,Lacks initiative and often misses deadlines.
+E112,Q1-2025,5,Trusted to handle critical and high-impact tasks independently.
+E112,Q2-2025,5,Demonstrates outstanding leadership and initiative.
+E112,H1-2025,5,Excels in teamwork and problem-solving.
+E113,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E113,Q2-2025,2,Rarely contributes ideas or suggestions in team settings.
+E113,H1-2025,4,Collaborates well and supports team objectives.
+E114,Q1-2025,4,Takes ownership of tasks and meets goals.
+E114,Q2-2025,1,Often unaware of project goals or timelines.
+E114,H1-2025,1,Frequently demonstrates poor communication skills.
+E115,Q1-2025,4,Often contributes helpful suggestions in team discussions.
+E115,Q2-2025,1,Fails to meet basic job expectations.
+E115,H1-2025,3,Occasionally misses details in deliverables.
+E116,Q1-2025,5,Continually delivers high-quality work ahead of deadlines.
+E116,Q2-2025,4,Demonstrates solid leadership potential.
+E116,H1-2025,3,Completes assigned tasks but lacks proactive engagement.
+E117,Q1-2025,5,Acts as a role model for peers across teams.
+E117,Q2-2025,1,Lacks initiative and often misses deadlines.
+E117,H1-2025,1,Requires close supervision and follow-ups.
+E118,Q1-2025,5,Proactively identifies and solves complex issues.
+E118,Q2-2025,4,Collaborates well and supports team objectives.
+E118,H1-2025,3,Adheres to processes but needs to improve adaptability.
+E119,Q1-2025,5,Frequently goes above and beyond role expectations.
+E119,Q2-2025,2,Improvement needed in meeting quality standards.
+E119,H1-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E120,Q1-2025,2,Requires regular supervision and support.
+E120,Q2-2025,2,Performance has been inconsistent this period.
+E120,H1-2025,3,Delivers satisfactory results with standard effort.
+E121,Q1-2025,2,Requires regular supervision and support.
+E121,Q2-2025,1,Fails to meet basic job expectations.
+E121,H1-2025,1,Lacks initiative and often misses deadlines.
+E122,Q1-2025,1,Struggles significantly with team collaboration.
+E122,Q2-2025,1,Fails to meet basic job expectations.
+E122,H1-2025,4,Very dependable and proactive.
+E123,Q1-2025,2,Below expectations in several areas.
+E123,Q2-2025,2,Needs frequent reminders to stay on track.
+E123,H1-2025,5,Consistently exceeds expectations in all areas.
+E124,Q1-2025,4,Very dependable and proactive.
+E124,Q2-2025,3,Adheres to processes but needs to improve adaptability.
+E124,H1-2025,5,Acts as a role model for peers across teams.
+E125,Q1-2025,1,Fails to act on feedback or show improvement.
+E125,Q2-2025,4,Takes ownership of tasks and meets goals.
+E125,H1-2025,3,Reliable performance with some room for improvement.
+E126,Q1-2025,3,Punctual and dependable but lacks initiative.
+E126,Q2-2025,3,Good team player but lacks consistency under pressure.
+E126,H1-2025,5,Continually delivers high-quality work ahead of deadlines.
+E127,Q1-2025,2,Lacks confidence in handling new responsibilities.
+E127,Q2-2025,1,Does not show adequate engagement with tasks.
+E127,H1-2025,5,Consistently exceeds expectations in all areas.
+E128,Q1-2025,3,Delivers satisfactory results with standard effort.
+E128,Q2-2025,5,Demonstrates outstanding leadership and initiative.
+E128,H1-2025,2,Shows limited problem-solving initiative.
+E129,Q1-2025,3,Delivers satisfactory results with standard effort.
+E129,Q2-2025,2,Needs to improve communication with peers.
+E129,H1-2025,1,Lacks attention to detail and accuracy.
+E130,Q1-2025,5,Communicates clearly and influences team success.
+E130,Q2-2025,2,Lacks confidence in handling new responsibilities.
+E130,H1-2025,3,Good team player but lacks consistency under pressure.
+E131,Q1-2025,1,Frequently demonstrates poor communication skills.
+E131,Q2-2025,5,Continually delivers high-quality work ahead of deadlines.
+E131,H1-2025,4,Shows strong communication and technical skills.
+E132,Q1-2025,2,Tends to avoid ownership of assigned work.
+E132,Q2-2025,3,Adheres to processes but needs to improve adaptability.
+E132,H1-2025,4,Demonstrates solid leadership potential.
+E133,Q1-2025,2,Tends to avoid ownership of assigned work.
+E133,Q2-2025,1,Needs a performance improvement plan and close mentoring.
+E133,H1-2025,4,Engaged in work and actively supports team success.
+E134,Q1-2025,4,Demonstrates solid leadership potential.
+E134,Q2-2025,5,Shows exceptional performance and reliability.
+E134,H1-2025,4,Often contributes helpful suggestions in team discussions.
+E135,Q1-2025,4,Collaborates well and supports team objectives.
+E135,Q2-2025,2,Improvement needed in meeting quality standards.
+E135,H1-2025,4,Collaborates well and supports team objectives.
+E136,Q1-2025,2,Improvement needed in meeting quality standards.
+E136,Q2-2025,2,Struggles with workload prioritization.
+E136,H1-2025,3,Meets expectations in most areas.
+E137,Q1-2025,4,Frequently exceeds performance expectations.
+E137,Q2-2025,2,Performance has been inconsistent this period.
+E137,H1-2025,2,Requires regular supervision and support.
+E138,Q1-2025,2,Improvement needed in meeting quality standards.
+E138,Q2-2025,2,Needs frequent reminders to stay on track.
+E138,H1-2025,1,Often unaware of project goals or timelines.
+E139,Q1-2025,4,Frequently exceeds performance expectations.
+E139,Q2-2025,1,Does not show adequate engagement with tasks.
+E139,H1-2025,1,Often unaware of project goals or timelines.
+E140,Q1-2025,5,Communicates clearly and influences team success.
+E140,Q2-2025,5,Drives innovation and continuously seeks improvement.
+E140,H1-2025,4,Takes ownership of tasks and meets goals.
+E141,Q1-2025,3,Completes assigned tasks but lacks proactive engagement.
+E141,Q2-2025,3,Reliable performance with some room for improvement.
+E141,H1-2025,3,Occasionally misses details in deliverables.
+E142,Q1-2025,3,Meets expectations in most areas.
+E142,Q2-2025,5,Drives innovation and continuously seeks improvement.
+E142,H1-2025,1,Lacks initiative and often misses deadlines.
+E143,Q1-2025,4,Shows strong communication and technical skills.
+E143,Q2-2025,4,Responds well to feedback and adapts quickly.
+E143,H1-2025,4,Takes ownership of tasks and meets goals.
+E144,Q1-2025,1,Disrupts team workflow due to unreliability.
+E144,Q2-2025,4,Consistently delivers quality work with minimal supervision.
+E144,H1-2025,2,Below expectations in several areas.
+E145,Q1-2025,3,Reliable performance with some room for improvement.
+E145,Q2-2025,4,Shows strong communication and technical skills.
+E145,H1-2025,1,Fails to act on feedback or show improvement.
+E146,Q1-2025,1,Lacks attention to detail and accuracy.
+E146,Q2-2025,2,Rarely contributes ideas or suggestions in team settings.
+E146,H1-2025,5,Continually delivers high-quality work ahead of deadlines.
+E147,Q1-2025,1,Disrupts team workflow due to unreliability.
+E147,Q2-2025,1,Requires close supervision and follow-ups.
+E147,H1-2025,1,Lacks initiative and often misses deadlines.
+E148,Q1-2025,1,Requires close supervision and follow-ups.
+E148,Q2-2025,3,Completes assigned tasks but lacks proactive engagement.
+E148,H1-2025,4,Very dependable and proactive.
+E149,Q1-2025,5,Shows exceptional performance and reliability.
+E149,Q2-2025,3,Delivers satisfactory results with standard effort.
+E149,H1-2025,1,Struggles significantly with team collaboration.
+E150,Q1-2025,3,Participates in team discussions but rarely takes the lead.
+E150,Q2-2025,4,Engaged in work and actively supports team success.
+E150,H1-2025,2,Needs frequent reminders to stay on track.
+E151,Q1-2025,2,Lacks confidence in handling new responsibilities.
+E151,Q2-2025,2,Improvement needed in meeting quality standards.
+E151,H1-2025,4,Frequently exceeds performance expectations.
+E152,Q1-2025,1,Frequently demonstrates poor communication skills.
+E152,Q2-2025,5,Demonstrates outstanding leadership and initiative.
+E152,H1-2025,3,Delivers satisfactory results with standard effort.
+E153,Q1-2025,2,Below expectations in several areas.
+E153,Q2-2025,4,Frequently exceeds performance expectations.
+E153,H1-2025,4,Very dependable and proactive.
+E154,Q1-2025,2,Struggles with workload prioritization.
+E154,Q2-2025,4,Frequently exceeds performance expectations.
+E154,H1-2025,1,Does not show adequate engagement with tasks.
+E155,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E155,Q2-2025,5,Demonstrates outstanding leadership and initiative.
+E155,H1-2025,2,Needs frequent reminders to stay on track.
+E156,Q1-2025,4,Very dependable and proactive.
+E156,Q2-2025,1,Underperforming in key areas of responsibility.
+E156,H1-2025,2,Tends to avoid ownership of assigned work.
+E157,Q1-2025,2,Improvement needed in meeting quality standards.
+E157,Q2-2025,3,Good team player but lacks consistency under pressure.
+E157,H1-2025,2,Below expectations in several areas.
+E158,Q1-2025,5,Communicates clearly and influences team success.
+E158,Q2-2025,5,Exhibits a strong sense of ownership and accountability.
+E158,H1-2025,2,Requires regular supervision and support.
+E159,Q1-2025,5,Demonstrates outstanding leadership and initiative.
+E159,Q2-2025,3,Requires moderate support in planning and execution.
+E159,H1-2025,5,Drives innovation and continuously seeks improvement.
+E160,Q1-2025,3,Occasionally misses details in deliverables.
+E160,Q2-2025,1,Often unaware of project goals or timelines.
+E160,H1-2025,1,Disrupts team workflow due to unreliability.
+E161,Q1-2025,4,Engaged in work and actively supports team success.
+E161,Q2-2025,2,Below expectations in several areas.
+E161,H1-2025,4,Shows strong communication and technical skills.
+E162,Q1-2025,3,Requires moderate support in planning and execution.
+E162,Q2-2025,2,Lacks confidence in handling new responsibilities.
+E162,H1-2025,2,Needs to improve communication with peers.
+E163,Q1-2025,4,Frequently exceeds performance expectations.
+E163,Q2-2025,3,Delivers satisfactory results with standard effort.
+E163,H1-2025,1,Needs a performance improvement plan and close mentoring.
+E164,Q1-2025,2,Often delays task completion and follow-through.
+E164,Q2-2025,1,Fails to meet basic job expectations.
+E164,H1-2025,1,Does not show adequate engagement with tasks.
+E165,Q1-2025,3,Needs occasional guidance on complex tasks.
+E165,Q2-2025,3,Needs occasional guidance on complex tasks.
+E165,H1-2025,1,Needs a performance improvement plan and close mentoring.
+E166,Q1-2025,3,Completes assigned tasks but lacks proactive engagement.
+E166,Q2-2025,4,Demonstrates solid leadership potential.
+E166,H1-2025,1,Requires close supervision and follow-ups.
+E167,Q1-2025,3,Should focus on improving time management.
+E167,Q2-2025,5,Shows exceptional performance and reliability.
+E167,H1-2025,1,Frequently demonstrates poor communication skills.
+E168,Q1-2025,4,Responds well to feedback and adapts quickly.
+E168,Q2-2025,5,Proactively identifies and solves complex issues.
+E168,H1-2025,3,Occasionally misses details in deliverables.
+E169,Q1-2025,5,Demonstrates outstanding leadership and initiative.
+E169,Q2-2025,2,Needs to improve communication with peers.
+E169,H1-2025,4,Consistently delivers quality work with minimal supervision.
+E170,Q1-2025,2,Performance has been inconsistent this period.
+E170,Q2-2025,2,Tends to avoid ownership of assigned work.
+E170,H1-2025,3,Punctual and dependable but lacks initiative.
+E171,Q1-2025,3,Meets expectations in most areas.
+E171,Q2-2025,5,Trusted to handle critical and high-impact tasks independently.
+E171,H1-2025,2,Shows limited problem-solving initiative.
+E172,Q1-2025,4,Shows strong communication and technical skills.
+E172,Q2-2025,5,Exhibits a strong sense of ownership and accountability.
+E172,H1-2025,4,Demonstrates solid leadership potential.
+E173,Q1-2025,4,Consistently delivers quality work with minimal supervision.
+E173,Q2-2025,5,Shows exceptional performance and reliability.
+E173,H1-2025,5,Continually delivers high-quality work ahead of deadlines.
+E174,Q1-2025,3,Should focus on improving time management.
+E174,Q2-2025,5,Frequently goes above and beyond role expectations.
+E174,H1-2025,1,Lacks attention to detail and accuracy.
+E175,Q1-2025,1,Struggles significantly with team collaboration.
+E175,Q2-2025,3,Adheres to processes but needs to improve adaptability.
+E175,H1-2025,4,Takes ownership of tasks and meets goals.
+E176,Q1-2025,5,Continually delivers high-quality work ahead of deadlines.
+E176,Q2-2025,3,Completes assigned tasks but lacks proactive engagement.
+E176,H1-2025,4,Meets deadlines with consistent quality and focus.
+E177,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.
+E177,Q2-2025,5,Excels in teamwork and problem-solving.
+E177,H1-2025,3,Meets expectations in most areas.
+E178,Q1-2025,2,Struggles with workload prioritization.
+E178,Q2-2025,3,Punctual and dependable but lacks initiative.
+E178,H1-2025,5,Exhibits a strong sense of ownership and accountability.
+E179,Q1-2025,2,Below expectations in several areas.
+E179,Q2-2025,5,Consistently exceeds expectations in all areas.
+E179,H1-2025,3,Occasionally misses details in deliverables.
+E180,Q1-2025,4,Collaborates well and supports team objectives.
+E180,Q2-2025,4,Frequently exceeds performance expectations.
+E180,H1-2025,1,Requires close supervision and follow-ups.
+E181,Q1-2025,2,Requires regular supervision and support.
+E181,Q2-2025,1,Struggles significantly with team collaboration.
+E181,H1-2025,3,Delivers satisfactory results with standard effort.
+E182,Q1-2025,2,Rarely contributes ideas or suggestions in team settings.
+E182,Q2-2025,4,Engaged in work and actively supports team success.
+E182,H1-2025,1,Underperforming in key areas of responsibility.
+E183,Q1-2025,2,Improvement needed in meeting quality standards.
+E183,Q2-2025,3,Punctual and dependable but lacks initiative.
+E183,H1-2025,4,Meets deadlines with consistent quality and focus.
+E184,Q1-2025,1,Does not show adequate engagement with tasks.
+E184,Q2-2025,1,Lacks initiative and often misses deadlines.
+E184,H1-2025,2,Improvement needed in meeting quality standards.
+E185,Q1-2025,4,Engaged in work and actively supports team success.
+E185,Q2-2025,5,Communicates clearly and influences team success.
+E185,H1-2025,5,Trusted to handle critical and high-impact tasks independently.
+E186,Q1-2025,2,Lacks confidence in handling new responsibilities.
+E186,Q2-2025,1,Often unaware of project goals or timelines.
+E186,H1-2025,3,Good team player but lacks consistency under pressure.
+E187,Q1-2025,3,Participates in team discussions but rarely takes the lead.
+E187,Q2-2025,4,Frequently exceeds performance expectations.
+E187,H1-2025,4,Shows strong communication and technical skills.
+E188,Q1-2025,1,Requires close supervision and follow-ups.
+E188,Q2-2025,5,Shows exceptional performance and reliability.
+E188,H1-2025,4,Often contributes helpful suggestions in team discussions.
+E189,Q1-2025,4,Consistently delivers quality work with minimal supervision.
+E189,Q2-2025,3,Participates in team discussions but rarely takes the lead.
+E189,H1-2025,4,Consistently delivers quality work with minimal supervision.
+E190,Q1-2025,5,Demonstrates outstanding leadership and initiative.
+E190,Q2-2025,3,Good team player but lacks consistency under pressure.
+E190,H1-2025,2,Below expectations in several areas.
+E191,Q1-2025,5,Consistently exceeds expectations in all areas.
+E191,Q2-2025,5,Acts as a role model for peers across teams.
+E191,H1-2025,4,Demonstrates solid leadership potential.
+E192,Q1-2025,4,Consistently delivers quality work with minimal supervision.
+E192,Q2-2025,2,Requires regular supervision and support.
+E192,H1-2025,2,Below expectations in several areas.
+E193,Q1-2025,2,Often delays task completion and follow-through.
+E193,Q2-2025,1,Often unaware of project goals or timelines.
+E193,H1-2025,1,Disrupts team workflow due to unreliability.
+E194,Q1-2025,1,Lacks initiative and often misses deadlines.
+E194,Q2-2025,3,Completes assigned tasks but lacks proactive engagement.
+E194,H1-2025,2,Performance has been inconsistent this period.
+E195,Q1-2025,1,Does not show adequate engagement with tasks.
+E195,Q2-2025,2,Shows limited problem-solving initiative.
+E195,H1-2025,4,Engaged in work and actively supports team success.
+E196,Q1-2025,2,Needs frequent reminders to stay on track.
+E196,Q2-2025,1,Fails to act on feedback or show improvement.
+E196,H1-2025,2,Below expectations in several areas.
+E197,Q1-2025,4,Consistently delivers quality work with minimal supervision.
+E197,Q2-2025,3,Reliable performance with some room for improvement.
+E197,H1-2025,4,Takes ownership of tasks and meets goals.
+E198,Q1-2025,2,Tends to avoid ownership of assigned work.
+E198,Q2-2025,1,Frequently demonstrates poor communication skills.
+E198,H1-2025,4,Takes ownership of tasks and meets goals.
+E199,Q1-2025,4,Meets deadlines with consistent quality and focus.
+E199,Q2-2025,1,Often unaware of project goals or timelines.
+E199,H1-2025,1,Lacks attention to detail and accuracy.
+E200,Q1-2025,3,Delivers satisfactory results with standard effort.
+E200,Q2-2025,5,Demonstrates outstanding leadership and initiative.
+E200,H1-2025,5,Shows exceptional performance and reliability.

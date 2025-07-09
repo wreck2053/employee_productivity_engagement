@@ -1,0 +1,51 @@
+version: 2
+
+models:
+  - name: int_project_hours
+    description: >
+      Aggregated hours logged per employee per project per day from the timesheets staging model.
+    columns:
+      - name: project_code
+        description: Project identifier.
+        tests:
+          - not_null
+      - name: employee_id
+        description: Employee identifier.
+        tests:
+          - not_null
+      - name: log_date
+        description: Date of time entry.
+      - name: total_hours
+        description: Total hours logged by the employee on the project for the day.
+
+  - name: int_engagement_scores
+    description: >
+      Engagement scores per employee, with truncated survey dates for trend analysis.
+    columns:
+      - name: employee_id
+        description: Employee identifier.
+        tests:
+          - not_null
+      - name: survey_date
+        description: Original date of the survey.
+      - name: survey_month
+        description: Month of the survey (used for trend aggregation).
+      - name: engagement_score
+        description: Numeric score indicating employee engagement.
+
+  - name: int_attendance_summary
+    description: >
+      Summarized attendance data per employee, including total and present days, and calculated presence rate.
+    columns:
+      - name: employee_id
+        description: Employee identifier.
+        tests:
+          - not_null
+      - name: total_days
+        description: Total attendance records for the employee.
+      - name: present_days
+        description: Number of days the employee was marked present.
+      - name: absent_days
+        description: Number of days the employee was marked absent.
+      - name: presence_rate
+        description: Ratio of present_days to total_days.

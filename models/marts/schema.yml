@@ -1,0 +1,77 @@
+version: 2
+
+models:
+  - name: fct_project_productivity
+    description: >
+      Fact table combining timesheet hours with employee and project metadata for analyzing hours per project.
+    columns:
+      - name: project_code
+        description: Project identifier.
+        tests:
+          - not_null
+      - name: project_name
+        description: Human-readable project name.
+      - name: client_name
+        description: Client associated with the project.
+      - name: employee_id
+        description: Employee identifier.
+        tests:
+          - not_null
+      - name: department
+        description: Department of the employee.
+      - name: role
+        description: Role or position of the employee.
+      - name: log_date
+        description: Date of time entry.
+      - name: total_hours
+        description: Total hours logged by the employee.
+
+  - name: fct_employee_engagement
+    description: >
+      Fact table for employee engagement, used to analyze trends over time by department and role.
+    columns:
+      - name: employee_id
+        description: Employee identifier.
+        tests:
+          - not_null
+      - name: name
+        description: Full name of the employee.
+      - name: department
+        description: Department the employee belongs to.
+      - name: role
+        description: Role or job title of the employee.
+      - name: survey_date
+        description: Original survey date.
+      - name: survey_month
+        description: Month of the survey (used for aggregation).
+      - name: engagement_score
+        description: Score indicating level of engagement.
+
+  - name: fct_employee_attendance
+    description: >
+      Fact table summarizing employee attendance metrics, enriched with employee and project metadata.
+    columns:
+      - name: employee_id
+        description: Employee identifier.
+        tests:
+          - not_null
+      - name: name
+        description: Full name of the employee.
+      - name: department
+        description: Department of the employee.
+      - name: role
+        description: Job role or title of the employee.
+      - name: project_code
+        description: Most recent project assignment code for the employee.
+      - name: project_name
+        description: Name of the most recent project.
+      - name: client_name
+        description: Client associated with the most recent project.
+      - name: total_days
+        description: Total number of attendance records.
+      - name: present_days
+        description: Number of days present.
+      - name: absent_days
+        description: Number of days absent.
+      - name: presence_rate
+        description: Percentage of days present over total days.
