@@ -21,38 +21,18 @@ print("🔧 Initializing employee dataset...")
 dept_role_map = {
     "Engineering": [
         "Software Engineer",
-        "DevOps Engineer",
-        "Engineering Manager",
-        "Data Engineer",
-        "Technical Lead",
     ],
     "HR": [
-        "HR Coordinator",
         "HR Manager",
-        "Recruiter",
-        "HR Analyst",
-        "Training Specialist",
     ],
     "Marketing": [
         "Marketing Coordinator",
-        "Marketing Manager",
-        "Brand Manager",
-        "Digital Marketing Analyst",
-        "Social Media Manager",
     ],
     "Sales": [
         "Sales Executive",
-        "Account Manager",
-        "Sales Manager",
-        "Customer Success Manager",
-        "Sales Analyst",
     ],
     "Finance": [
         "Financial Analyst",
-        "Finance Manager",
-        "Accountant",
-        "Budget Analyst",
-        "Payroll Specialist",
     ],
 }
 
@@ -164,24 +144,58 @@ for i, code in enumerate(project_codes):
 project_meta_df = pd.DataFrame(project_meta)
 print("✅ Created project metadata with real client names.")
 
+# Create a mapping from project_code to client_name for easy lookup
+project_to_client = {
+    row["project_code"]: row["client_name"] for _, row in project_meta_df.iterrows()
+}
 
-# Generate attendance
-attendance_data = []
+# Generate attendance with client-based bias
 print("🕒 Generating attendance records...")
 
+# Define attendance bias per client
+client_attendance_bias_map = {
+    "BMW": [0.95, 0.05, 0],
+    "Google": [0.95, 0.05, 0],
+    "Adobe": [0.95, 0.05, 0],
+    "Oracle": [0.60, 0.40, 0],
+    "IBM": [0.60, 0.40, 0],
+    "Meta": [0.60, 0.40, 0],
+    # Others will get the default
+}
+default_attendance_prob = [0.80, 0.20, 0]
+
+attendance_data = []
+
 for _, emp in employees.iterrows():
+    emp_id = emp["employee_id"]
+
     for day in date_range:
-        status = np.random.choice(["present", "absent", "leave"], p=[0.88, 0.08, 0.04])
-        attendance_data.append(
-            {
-                "employee_id": emp["employee_id"],
-                "date": day,
-                "attendance_status": status,
-            }
-        )
+        # Find the project assignment for this employee on this day
+        active_project = project_schedule_df[
+            (project_schedule_df["employee_id"] == emp_id)
+            & (project_schedule_df["start_date"] <= day)
+            & (project_schedule_df["end_date"] >= day)
+        ]
+
+        if not active_project.empty:
+            project_code = active_project.iloc[0]["project_code"]
+            client = project_to_client.get(project_code, "Unknown")
+
+            # Get attendance probabilities based on client
+            probs = client_attendance_bias_map.get(client, default_attendance_prob)
+
+            status = np.random.choice(["present", "absent", "leave"], p=probs)
+            attendance_data.append(
+                {
+                    "employee_id": emp_id,
+                    "date": day,
+                    "attendance_status": status,
+                }
+            )
 
 attendance_df = pd.DataFrame(attendance_data)
 print(f"✅ Generated {len(attendance_df)} attendance records.")
+
 
 # Generate timesheets (based on project schedule)
 print("🗂️ Generating timesheet entries for present days...")
@@ -470,25 +484,66 @@ paraphrased_feedback.extend(feedback_score_map)
 
 print(f"✅ Generated {len(paraphrased_feedback)} feedback variations.")
 
-# Build survey data
+# Build survey data with bias based on client projects
+print("📝 Generating biweekly employee surveys with client-based bias...")
+
 survey_data = []
 
+# Define score bias per client
+client_bias_map = {
+    "BMW": [5],
+    "Google": [5],
+    "Adobe": [5],
+    "Oracle": [1],
+    "IBM": [1],
+    "Meta": [1],
+    # Other clients will use full score range (1–5)
+}
+
+# Group feedback by score for fast lookup
+feedback_by_score = {i: [] for i in range(1, 6)}
+for score, text in paraphrased_feedback:
+    feedback_by_score[score].append(text)
+
+# Iterate over each survey date and employee
 for survey_date in pd.date_range(start=start_date, end=end_date, freq="2W"):
     for _, emp in employees.iterrows():
-        # Add some variability - employees might skip surveys occasionally
         if random.random() < 0.95:  # 95% response rate
-            score, text = random.choice(paraphrased_feedback)
-            survey_data.append(
-                {
-                    "employee_id": emp["employee_id"],
-                    "survey_date": survey_date,
-                    "engagement_score": score,
-                    "feedback_text": text,
-                }
-            )
+            emp_id = emp["employee_id"]
+
+            # Get current project assignment for the survey date
+            active_proj = project_schedule_df[
+                (project_schedule_df["employee_id"] == emp_id)
+                & (project_schedule_df["start_date"] <= survey_date)
+                & (project_schedule_df["end_date"] >= survey_date)
+            ]
+
+            if not active_proj.empty:
+                proj_code = active_proj.iloc[0]["project_code"]
+                client = project_to_client.get(proj_code, None)
+
+                # Determine score pool based on client bias
+                if client in client_bias_map:
+                    possible_scores = client_bias_map[client]
+                else:
+                    possible_scores = [1, 2, 3, 4, 5]
+
+                # Choose score and sample feedback
+                score = random.choice(possible_scores)
+                feedback_text = random.choice(feedback_by_score[score])
+
+                survey_data.append(
+                    {
+                        "employee_id": emp_id,
+                        "survey_date": survey_date,
+                        "engagement_score": score,
+                        "feedback_text": feedback_text,
+                    }
+                )
 
 surveys_df = pd.DataFrame(survey_data)
-print(f"✅ Generated {len(surveys_df)} survey responses.")
+print(f"✅ Generated {len(surveys_df)} survey responses with client-based score bias.")
+
 
 # Generate performance reviews
 print("📋 Generating performance reviews...")
