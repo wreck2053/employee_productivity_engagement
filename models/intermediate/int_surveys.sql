@@ -1,4 +1,4 @@
--- models/intermediate/int_engagement_scores.sql
+-- models/intermediate/int_surveys.sql
 
 with surveys as (
     select *

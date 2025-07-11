@@ -1,15 +1,66 @@
-Welcome to your new dbt project!
+# Employee Productivity Engagement Analytics
 
-### Using the starter project
+This project analyzes employee engagement, productivity, sentiment, and clustering using dbt and Python.
 
-Try running the following commands:
-- dbt run
-- dbt test
+## 📁 Project Structure
 
+```
+project_root/
+│
+├── models/
+│   ├── staging/
+│   ├── intermediate/
+│   └── marts/
+│
+├── stretch_goal/
+│   ├── employee_sentiment.py
+│   └── employee_clustering.py
+│
+├── dbt_project.yml
+├── README.md
+└── ...
+```
 
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+## ✅ Execution Order
+
+Follow these steps **in order** to build all necessary models:
+
+### 1. Run All Staging Models
+
+These models load and prepare raw data for further transformation.
+
+```bash
+dbt run --select staging
+```
+
+### 2. Generate Sentiment Features via Python
+
+This script creates a view called `int_employee_sentiment` using Python and sentiment analysis.
+
+```bash
+python stretch_goal/employee_sentiment.py
+```
+
+### 3. Run All Intermediate Models
+
+This step creates derived features like attendance, survey aggregation, productivity, and sentiment scores.
+
+```bash
+dbt run --select intermediate
+```
+
+### 4. Perform Clustering via Python
+
+This script enriches the `int_employee_clustering` model with cluster labels and PCA values.
+
+```bash
+python stretch_goal/employee_clustering.py
+```
+
+### 5. Run All Fact Models
+
+These final models (`fct_`) build the tables used for reporting in Power BI and other tools.
+
+```bash
+dbt run --select marts
+```

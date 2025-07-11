@@ -1,4 +1,4 @@
--- models/intermediate/int_project_hours.sql
+-- models/intermediate/int_timesheets.sql
 
 with timesheets as (
     select *

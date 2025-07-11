@@ -1,0 +1,601 @@
+employee_id,review_period,performance_score,review_notes,sentiment_label,sentiment_confidence
+E001,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E001,Q2-2025,5,Drives innovation and continuously seeks improvement.,POSITIVE,0.9987931251525879
+E001,H1-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E002,Q1-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E002,Q2-2025,2,Lacks confidence in handling new responsibilities.,NEGATIVE,0.9997819066047668
+E002,H1-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E003,Q1-2025,2,Needs frequent reminders to stay on track.,NEGATIVE,0.994293749332428
+E003,Q2-2025,2,Rarely contributes ideas or suggestions in team settings.,NEGATIVE,0.9992477893829346
+E003,H1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E004,Q1-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E004,Q2-2025,3,Adheres to processes but needs to improve adaptability.,NEGATIVE,0.9964370727539062
+E004,H1-2025,1,Needs a performance improvement plan and close mentoring.,NEGATIVE,0.9979197382926941
+E005,Q1-2025,4,Meets deadlines with consistent quality and focus.,POSITIVE,0.9998295307159424
+E005,Q2-2025,3,Delivers satisfactory results with standard effort.,POSITIVE,0.9997913241386414
+E005,H1-2025,4,Responds well to feedback and adapts quickly.,POSITIVE,0.9995354413986206
+E006,Q1-2025,3,Occasionally misses details in deliverables.,NEGATIVE,0.9986318945884705
+E006,Q2-2025,1,Fails to act on feedback or show improvement.,NEGATIVE,0.9997685551643372
+E006,H1-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E007,Q1-2025,5,Proactively identifies and solves complex issues.,POSITIVE,0.9995586276054382
+E007,Q2-2025,4,Meets deadlines with consistent quality and focus.,POSITIVE,0.9998295307159424
+E007,H1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E008,Q1-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E008,Q2-2025,1,Requires close supervision and follow-ups.,NEGATIVE,0.9586246609687805
+E008,H1-2025,2,Tends to avoid ownership of assigned work.,NEGATIVE,0.9993411898612976
+E009,Q1-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E009,Q2-2025,5,Continually delivers high-quality work ahead of deadlines.,POSITIVE,0.9998435974121094
+E009,H1-2025,5,Excels in teamwork and problem-solving.,POSITIVE,0.9998550415039062
+E010,Q1-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E010,Q2-2025,5,Continually delivers high-quality work ahead of deadlines.,POSITIVE,0.9998435974121094
+E010,H1-2025,3,Occasionally misses details in deliverables.,NEGATIVE,0.9986318945884705
+E011,Q1-2025,5,Continually delivers high-quality work ahead of deadlines.,POSITIVE,0.9998435974121094
+E011,Q2-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E011,H1-2025,1,Needs a performance improvement plan and close mentoring.,NEGATIVE,0.9979197382926941
+E012,Q1-2025,2,Needs to improve communication with peers.,NEGATIVE,0.9984373450279236
+E012,Q2-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E012,H1-2025,4,Shows strong communication and technical skills.,POSITIVE,0.9998594522476196
+E013,Q1-2025,3,Punctual and dependable but lacks initiative.,NEGATIVE,0.9996110796928406
+E013,Q2-2025,4,Consistently delivers quality work with minimal supervision.,POSITIVE,0.9995476603507996
+E013,H1-2025,1,Disrupts team workflow due to unreliability.,NEGATIVE,0.9997292160987854
+E014,Q1-2025,2,Needs frequent reminders to stay on track.,NEGATIVE,0.994293749332428
+E014,Q2-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E014,H1-2025,1,Lacks initiative and often misses deadlines.,NEGATIVE,0.9997729659080505
+E015,Q1-2025,5,Excels in teamwork and problem-solving.,POSITIVE,0.9998550415039062
+E015,Q2-2025,4,Collaborates well and supports team objectives.,POSITIVE,0.999840497970581
+E015,H1-2025,5,Demonstrates outstanding leadership and initiative.,POSITIVE,0.9998492002487183
+E016,Q1-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E016,Q2-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E016,H1-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E017,Q1-2025,1,Needs a performance improvement plan and close mentoring.,NEGATIVE,0.9979197382926941
+E017,Q2-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E017,H1-2025,5,Consistently exceeds expectations in all areas.,POSITIVE,0.9997255206108093
+E018,Q1-2025,1,Lacks initiative and often misses deadlines.,NEGATIVE,0.9997729659080505
+E018,Q2-2025,1,Underperforming in key areas of responsibility.,NEGATIVE,0.9771788120269775
+E018,H1-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E019,Q1-2025,5,Communicates clearly and influences team success.,POSITIVE,0.9997870326042175
+E019,Q2-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E019,H1-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E020,Q1-2025,3,Good team player but lacks consistency under pressure.,NEGATIVE,0.9945498108863831
+E020,Q2-2025,2,Lacks confidence in handling new responsibilities.,NEGATIVE,0.9997819066047668
+E020,H1-2025,4,Often contributes helpful suggestions in team discussions.,POSITIVE,0.9984320998191833
+E021,Q1-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E021,Q2-2025,1,Fails to act on feedback or show improvement.,NEGATIVE,0.9997685551643372
+E021,H1-2025,3,Reliable performance with some room for improvement.,POSITIVE,0.8956242799758911
+E022,Q1-2025,1,Fails to meet basic job expectations.,NEGATIVE,0.9997643828392029
+E022,Q2-2025,5,Continually delivers high-quality work ahead of deadlines.,POSITIVE,0.9998435974121094
+E022,H1-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E023,Q1-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E023,Q2-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E023,H1-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E024,Q1-2025,4,Consistently delivers quality work with minimal supervision.,POSITIVE,0.9995476603507996
+E024,Q2-2025,3,Reliable performance with some room for improvement.,POSITIVE,0.8956242799758911
+E024,H1-2025,3,Adheres to processes but needs to improve adaptability.,NEGATIVE,0.9964370727539062
+E025,Q1-2025,2,Improvement needed in meeting quality standards.,POSITIVE,0.9900850057601929
+E025,Q2-2025,1,Fails to meet basic job expectations.,NEGATIVE,0.9997643828392029
+E025,H1-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E026,Q1-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E026,Q2-2025,5,Communicates clearly and influences team success.,POSITIVE,0.9997870326042175
+E026,H1-2025,4,Engaged in work and actively supports team success.,POSITIVE,0.999840497970581
+E027,Q1-2025,4,Demonstrates solid leadership potential.,POSITIVE,0.9998563528060913
+E027,Q2-2025,1,Underperforming in key areas of responsibility.,NEGATIVE,0.9771788120269775
+E027,H1-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E028,Q1-2025,4,Very dependable and proactive.,POSITIVE,0.9997135996818542
+E028,Q2-2025,2,Struggles with workload prioritization.,NEGATIVE,0.9971066117286682
+E028,H1-2025,5,Proactively identifies and solves complex issues.,POSITIVE,0.9995586276054382
+E029,Q1-2025,3,Adheres to processes but needs to improve adaptability.,NEGATIVE,0.9964370727539062
+E029,Q2-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E029,H1-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E030,Q1-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E030,Q2-2025,2,Lacks confidence in handling new responsibilities.,NEGATIVE,0.9997819066047668
+E030,H1-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E031,Q1-2025,5,Demonstrates outstanding leadership and initiative.,POSITIVE,0.9998492002487183
+E031,Q2-2025,1,Needs a performance improvement plan and close mentoring.,NEGATIVE,0.9979197382926941
+E031,H1-2025,4,Takes ownership of tasks and meets goals.,POSITIVE,0.9996492862701416
+E032,Q1-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E032,Q2-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E032,H1-2025,1,Fails to act on feedback or show improvement.,NEGATIVE,0.9997685551643372
+E033,Q1-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E033,Q2-2025,1,Frequently demonstrates poor communication skills.,NEGATIVE,0.9997687935829163
+E033,H1-2025,4,Often contributes helpful suggestions in team discussions.,POSITIVE,0.9984320998191833
+E034,Q1-2025,4,Takes ownership of tasks and meets goals.,POSITIVE,0.9996492862701416
+E034,Q2-2025,1,Lacks initiative and often misses deadlines.,NEGATIVE,0.9997729659080505
+E034,H1-2025,1,Requires close supervision and follow-ups.,NEGATIVE,0.9586246609687805
+E035,Q1-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E035,Q2-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E035,H1-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E036,Q1-2025,2,Needs to improve communication with peers.,NEGATIVE,0.9984373450279236
+E036,Q2-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E036,H1-2025,3,Reliable performance with some room for improvement.,POSITIVE,0.8956242799758911
+E037,Q1-2025,3,Punctual and dependable but lacks initiative.,NEGATIVE,0.9996110796928406
+E037,Q2-2025,1,Disrupts team workflow due to unreliability.,NEGATIVE,0.9997292160987854
+E037,H1-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E038,Q1-2025,3,Meets expectations in most areas.,POSITIVE,0.9985839128494263
+E038,Q2-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E038,H1-2025,3,Adheres to processes but needs to improve adaptability.,NEGATIVE,0.9964370727539062
+E039,Q1-2025,4,Very dependable and proactive.,POSITIVE,0.9997135996818542
+E039,Q2-2025,2,Tends to avoid ownership of assigned work.,NEGATIVE,0.9993411898612976
+E039,H1-2025,4,Meets deadlines with consistent quality and focus.,POSITIVE,0.9998295307159424
+E040,Q1-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E040,Q2-2025,1,Lacks initiative and often misses deadlines.,NEGATIVE,0.9997729659080505
+E040,H1-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E041,Q1-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E041,Q2-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E041,H1-2025,4,Engaged in work and actively supports team success.,POSITIVE,0.999840497970581
+E042,Q1-2025,1,Does not show adequate engagement with tasks.,NEGATIVE,0.9997853636741638
+E042,Q2-2025,5,Proactively identifies and solves complex issues.,POSITIVE,0.9995586276054382
+E042,H1-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E043,Q1-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E043,Q2-2025,3,Needs occasional guidance on complex tasks.,NEGATIVE,0.9963207244873047
+E043,H1-2025,3,Good team player but lacks consistency under pressure.,NEGATIVE,0.9945498108863831
+E044,Q1-2025,4,Often contributes helpful suggestions in team discussions.,POSITIVE,0.9984320998191833
+E044,Q2-2025,4,Meets deadlines with consistent quality and focus.,POSITIVE,0.9998295307159424
+E044,H1-2025,4,Often contributes helpful suggestions in team discussions.,POSITIVE,0.9984320998191833
+E045,Q1-2025,2,Struggles with workload prioritization.,NEGATIVE,0.9971066117286682
+E045,Q2-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E045,H1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E046,Q1-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E046,Q2-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E046,H1-2025,2,Needs frequent reminders to stay on track.,NEGATIVE,0.994293749332428
+E047,Q1-2025,4,Takes ownership of tasks and meets goals.,POSITIVE,0.9996492862701416
+E047,Q2-2025,4,Very dependable and proactive.,POSITIVE,0.9997135996818542
+E047,H1-2025,2,Needs frequent reminders to stay on track.,NEGATIVE,0.994293749332428
+E048,Q1-2025,1,Does not show adequate engagement with tasks.,NEGATIVE,0.9997853636741638
+E048,Q2-2025,4,Shows strong communication and technical skills.,POSITIVE,0.9998594522476196
+E048,H1-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E049,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E049,Q2-2025,4,Very dependable and proactive.,POSITIVE,0.9997135996818542
+E049,H1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E050,Q1-2025,4,Responds well to feedback and adapts quickly.,POSITIVE,0.9995354413986206
+E050,Q2-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E050,H1-2025,2,Performance has been inconsistent this period.,NEGATIVE,0.9976059198379517
+E051,Q1-2025,2,Needs frequent reminders to stay on track.,NEGATIVE,0.994293749332428
+E051,Q2-2025,5,Consistently exceeds expectations in all areas.,POSITIVE,0.9997255206108093
+E051,H1-2025,3,Needs occasional guidance on complex tasks.,NEGATIVE,0.9963207244873047
+E052,Q1-2025,4,Responds well to feedback and adapts quickly.,POSITIVE,0.9995354413986206
+E052,Q2-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E052,H1-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E053,Q1-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E053,Q2-2025,4,Responds well to feedback and adapts quickly.,POSITIVE,0.9995354413986206
+E053,H1-2025,5,Drives innovation and continuously seeks improvement.,POSITIVE,0.9987931251525879
+E054,Q1-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E054,Q2-2025,5,Drives innovation and continuously seeks improvement.,POSITIVE,0.9987931251525879
+E054,H1-2025,2,Struggles with workload prioritization.,NEGATIVE,0.9971066117286682
+E055,Q1-2025,1,Fails to act on feedback or show improvement.,NEGATIVE,0.9997685551643372
+E055,Q2-2025,1,Disrupts team workflow due to unreliability.,NEGATIVE,0.9997292160987854
+E055,H1-2025,2,Needs to improve communication with peers.,NEGATIVE,0.9984373450279236
+E056,Q1-2025,1,Underperforming in key areas of responsibility.,NEGATIVE,0.9771788120269775
+E056,Q2-2025,3,Needs occasional guidance on complex tasks.,NEGATIVE,0.9963207244873047
+E056,H1-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E057,Q1-2025,5,Proactively identifies and solves complex issues.,POSITIVE,0.9995586276054382
+E057,Q2-2025,2,Performance has been inconsistent this period.,NEGATIVE,0.9976059198379517
+E057,H1-2025,5,Proactively identifies and solves complex issues.,POSITIVE,0.9995586276054382
+E058,Q1-2025,4,Demonstrates solid leadership potential.,POSITIVE,0.9998563528060913
+E058,Q2-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E058,H1-2025,1,Underperforming in key areas of responsibility.,NEGATIVE,0.9771788120269775
+E059,Q1-2025,3,Adheres to processes but needs to improve adaptability.,NEGATIVE,0.9964370727539062
+E059,Q2-2025,2,Performance has been inconsistent this period.,NEGATIVE,0.9976059198379517
+E059,H1-2025,1,Underperforming in key areas of responsibility.,NEGATIVE,0.9771788120269775
+E060,Q1-2025,3,Reliable performance with some room for improvement.,POSITIVE,0.8956242799758911
+E060,Q2-2025,4,Takes ownership of tasks and meets goals.,POSITIVE,0.9996492862701416
+E060,H1-2025,1,Struggles significantly with team collaboration.,NEGATIVE,0.998829185962677
+E061,Q1-2025,4,Demonstrates solid leadership potential.,POSITIVE,0.9998563528060913
+E061,Q2-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E061,H1-2025,1,Fails to meet basic job expectations.,NEGATIVE,0.9997643828392029
+E062,Q1-2025,1,Frequently demonstrates poor communication skills.,NEGATIVE,0.9997687935829163
+E062,Q2-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E062,H1-2025,5,Consistently exceeds expectations in all areas.,POSITIVE,0.9997255206108093
+E063,Q1-2025,3,Occasionally misses details in deliverables.,NEGATIVE,0.9986318945884705
+E063,Q2-2025,3,Needs occasional guidance on complex tasks.,NEGATIVE,0.9963207244873047
+E063,H1-2025,1,Requires close supervision and follow-ups.,NEGATIVE,0.9586246609687805
+E064,Q1-2025,1,Struggles significantly with team collaboration.,NEGATIVE,0.998829185962677
+E064,Q2-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E064,H1-2025,3,Punctual and dependable but lacks initiative.,NEGATIVE,0.9996110796928406
+E065,Q1-2025,5,Consistently exceeds expectations in all areas.,POSITIVE,0.9997255206108093
+E065,Q2-2025,5,Proactively identifies and solves complex issues.,POSITIVE,0.9995586276054382
+E065,H1-2025,4,Meets deadlines with consistent quality and focus.,POSITIVE,0.9998295307159424
+E066,Q1-2025,1,Requires close supervision and follow-ups.,NEGATIVE,0.9586246609687805
+E066,Q2-2025,5,Communicates clearly and influences team success.,POSITIVE,0.9997870326042175
+E066,H1-2025,5,Demonstrates outstanding leadership and initiative.,POSITIVE,0.9998492002487183
+E067,Q1-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E067,Q2-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E067,H1-2025,5,Consistently exceeds expectations in all areas.,POSITIVE,0.9997255206108093
+E068,Q1-2025,4,Very dependable and proactive.,POSITIVE,0.9997135996818542
+E068,Q2-2025,3,Needs occasional guidance on complex tasks.,NEGATIVE,0.9963207244873047
+E068,H1-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E069,Q1-2025,3,Good team player but lacks consistency under pressure.,NEGATIVE,0.9945498108863831
+E069,Q2-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E069,H1-2025,4,Often contributes helpful suggestions in team discussions.,POSITIVE,0.9984320998191833
+E070,Q1-2025,2,Struggles with workload prioritization.,NEGATIVE,0.9971066117286682
+E070,Q2-2025,4,Meets deadlines with consistent quality and focus.,POSITIVE,0.9998295307159424
+E070,H1-2025,4,Collaborates well and supports team objectives.,POSITIVE,0.999840497970581
+E071,Q1-2025,4,Takes ownership of tasks and meets goals.,POSITIVE,0.9996492862701416
+E071,Q2-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E071,H1-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E072,Q1-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E072,Q2-2025,1,Needs a performance improvement plan and close mentoring.,NEGATIVE,0.9979197382926941
+E072,H1-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E073,Q1-2025,1,Fails to meet basic job expectations.,NEGATIVE,0.9997643828392029
+E073,Q2-2025,5,Proactively identifies and solves complex issues.,POSITIVE,0.9995586276054382
+E073,H1-2025,5,Proactively identifies and solves complex issues.,POSITIVE,0.9995586276054382
+E074,Q1-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E074,Q2-2025,1,Needs a performance improvement plan and close mentoring.,NEGATIVE,0.9979197382926941
+E074,H1-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E075,Q1-2025,4,Consistently delivers quality work with minimal supervision.,POSITIVE,0.9995476603507996
+E075,Q2-2025,1,Struggles significantly with team collaboration.,NEGATIVE,0.998829185962677
+E075,H1-2025,4,Meets deadlines with consistent quality and focus.,POSITIVE,0.9998295307159424
+E076,Q1-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E076,Q2-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E076,H1-2025,1,Needs a performance improvement plan and close mentoring.,NEGATIVE,0.9979197382926941
+E077,Q1-2025,5,Proactively identifies and solves complex issues.,POSITIVE,0.9995586276054382
+E077,Q2-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E077,H1-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E078,Q1-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E078,Q2-2025,4,Often contributes helpful suggestions in team discussions.,POSITIVE,0.9984320998191833
+E078,H1-2025,1,Disrupts team workflow due to unreliability.,NEGATIVE,0.9997292160987854
+E079,Q1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E079,Q2-2025,5,Excels in teamwork and problem-solving.,POSITIVE,0.9998550415039062
+E079,H1-2025,4,Very dependable and proactive.,POSITIVE,0.9997135996818542
+E080,Q1-2025,1,Lacks initiative and often misses deadlines.,NEGATIVE,0.9997729659080505
+E080,Q2-2025,4,Demonstrates solid leadership potential.,POSITIVE,0.9998563528060913
+E080,H1-2025,5,Communicates clearly and influences team success.,POSITIVE,0.9997870326042175
+E081,Q1-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E081,Q2-2025,4,Shows strong communication and technical skills.,POSITIVE,0.9998594522476196
+E081,H1-2025,2,Needs to improve communication with peers.,NEGATIVE,0.9984373450279236
+E082,Q1-2025,2,Improvement needed in meeting quality standards.,POSITIVE,0.9900850057601929
+E082,Q2-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E082,H1-2025,1,Needs a performance improvement plan and close mentoring.,NEGATIVE,0.9979197382926941
+E083,Q1-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E083,Q2-2025,4,Takes ownership of tasks and meets goals.,POSITIVE,0.9996492862701416
+E083,H1-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E084,Q1-2025,1,Frequently demonstrates poor communication skills.,NEGATIVE,0.9997687935829163
+E084,Q2-2025,1,Fails to meet basic job expectations.,NEGATIVE,0.9997643828392029
+E084,H1-2025,3,Punctual and dependable but lacks initiative.,NEGATIVE,0.9996110796928406
+E085,Q1-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E085,Q2-2025,2,Lacks confidence in handling new responsibilities.,NEGATIVE,0.9997819066047668
+E085,H1-2025,4,Meets deadlines with consistent quality and focus.,POSITIVE,0.9998295307159424
+E086,Q1-2025,1,Disrupts team workflow due to unreliability.,NEGATIVE,0.9997292160987854
+E086,Q2-2025,3,Good team player but lacks consistency under pressure.,NEGATIVE,0.9945498108863831
+E086,H1-2025,5,Communicates clearly and influences team success.,POSITIVE,0.9997870326042175
+E087,Q1-2025,2,Below expectations in several areas.,POSITIVE,0.981836199760437
+E087,Q2-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E087,H1-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E088,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E088,Q2-2025,4,Very dependable and proactive.,POSITIVE,0.9997135996818542
+E088,H1-2025,3,Meets expectations in most areas.,POSITIVE,0.9985839128494263
+E089,Q1-2025,3,Adheres to processes but needs to improve adaptability.,NEGATIVE,0.9964370727539062
+E089,Q2-2025,4,Shows strong communication and technical skills.,POSITIVE,0.9998594522476196
+E089,H1-2025,1,Lacks initiative and often misses deadlines.,NEGATIVE,0.9997729659080505
+E090,Q1-2025,1,Struggles significantly with team collaboration.,NEGATIVE,0.998829185962677
+E090,Q2-2025,1,Fails to act on feedback or show improvement.,NEGATIVE,0.9997685551643372
+E090,H1-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E091,Q1-2025,5,Demonstrates outstanding leadership and initiative.,POSITIVE,0.9998492002487183
+E091,Q2-2025,4,Shows strong communication and technical skills.,POSITIVE,0.9998594522476196
+E091,H1-2025,5,Drives innovation and continuously seeks improvement.,POSITIVE,0.9987931251525879
+E092,Q1-2025,2,Rarely contributes ideas or suggestions in team settings.,NEGATIVE,0.9992477893829346
+E092,Q2-2025,2,Tends to avoid ownership of assigned work.,NEGATIVE,0.9993411898612976
+E092,H1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E093,Q1-2025,3,Good team player but lacks consistency under pressure.,NEGATIVE,0.9945498108863831
+E093,Q2-2025,4,Collaborates well and supports team objectives.,POSITIVE,0.999840497970581
+E093,H1-2025,1,Underperforming in key areas of responsibility.,NEGATIVE,0.9771788120269775
+E094,Q1-2025,3,Meets expectations in most areas.,POSITIVE,0.9985839128494263
+E094,Q2-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E094,H1-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E095,Q1-2025,4,Responds well to feedback and adapts quickly.,POSITIVE,0.9995354413986206
+E095,Q2-2025,3,Meets expectations in most areas.,POSITIVE,0.9985839128494263
+E095,H1-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E096,Q1-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E096,Q2-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E096,H1-2025,1,Requires close supervision and follow-ups.,NEGATIVE,0.9586246609687805
+E097,Q1-2025,3,Reliable performance with some room for improvement.,POSITIVE,0.8956242799758911
+E097,Q2-2025,3,Needs occasional guidance on complex tasks.,NEGATIVE,0.9963207244873047
+E097,H1-2025,4,Shows strong communication and technical skills.,POSITIVE,0.9998594522476196
+E098,Q1-2025,5,Drives innovation and continuously seeks improvement.,POSITIVE,0.9987931251525879
+E098,Q2-2025,1,Requires close supervision and follow-ups.,NEGATIVE,0.9586246609687805
+E098,H1-2025,3,Reliable performance with some room for improvement.,POSITIVE,0.8956242799758911
+E099,Q1-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E099,Q2-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E099,H1-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E100,Q1-2025,5,Excels in teamwork and problem-solving.,POSITIVE,0.9998550415039062
+E100,Q2-2025,2,Needs frequent reminders to stay on track.,NEGATIVE,0.994293749332428
+E100,H1-2025,4,Takes ownership of tasks and meets goals.,POSITIVE,0.9996492862701416
+E101,Q1-2025,1,Fails to meet basic job expectations.,NEGATIVE,0.9997643828392029
+E101,Q2-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E101,H1-2025,2,Improvement needed in meeting quality standards.,POSITIVE,0.9900850057601929
+E102,Q1-2025,2,Needs frequent reminders to stay on track.,NEGATIVE,0.994293749332428
+E102,Q2-2025,5,Exhibits a strong sense of ownership and accountability.,POSITIVE,0.9998077750205994
+E102,H1-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E103,Q1-2025,3,Occasionally misses details in deliverables.,NEGATIVE,0.9986318945884705
+E103,Q2-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E103,H1-2025,4,Consistently delivers quality work with minimal supervision.,POSITIVE,0.9995476603507996
+E104,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E104,Q2-2025,3,Punctual and dependable but lacks initiative.,NEGATIVE,0.9996110796928406
+E104,H1-2025,1,Fails to meet basic job expectations.,NEGATIVE,0.9997643828392029
+E105,Q1-2025,5,Drives innovation and continuously seeks improvement.,POSITIVE,0.9987931251525879
+E105,Q2-2025,3,Delivers satisfactory results with standard effort.,POSITIVE,0.9997913241386414
+E105,H1-2025,2,Below expectations in several areas.,POSITIVE,0.981836199760437
+E106,Q1-2025,4,Very dependable and proactive.,POSITIVE,0.9997135996818542
+E106,Q2-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E106,H1-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E107,Q1-2025,1,Frequently demonstrates poor communication skills.,NEGATIVE,0.9997687935829163
+E107,Q2-2025,4,Collaborates well and supports team objectives.,POSITIVE,0.999840497970581
+E107,H1-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E108,Q1-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E108,Q2-2025,1,Frequently demonstrates poor communication skills.,NEGATIVE,0.9997687935829163
+E108,H1-2025,2,Below expectations in several areas.,POSITIVE,0.981836199760437
+E109,Q1-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E109,Q2-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E109,H1-2025,3,Delivers satisfactory results with standard effort.,POSITIVE,0.9997913241386414
+E110,Q1-2025,2,Rarely contributes ideas or suggestions in team settings.,NEGATIVE,0.9992477893829346
+E110,Q2-2025,2,Lacks confidence in handling new responsibilities.,NEGATIVE,0.9997819066047668
+E110,H1-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E111,Q1-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E111,Q2-2025,3,Needs occasional guidance on complex tasks.,NEGATIVE,0.9963207244873047
+E111,H1-2025,2,Needs frequent reminders to stay on track.,NEGATIVE,0.994293749332428
+E112,Q1-2025,3,Reliable performance with some room for improvement.,POSITIVE,0.8956242799758911
+E112,Q2-2025,3,Reliable performance with some room for improvement.,POSITIVE,0.8956242799758911
+E112,H1-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E113,Q1-2025,2,Struggles with workload prioritization.,NEGATIVE,0.9971066117286682
+E113,Q2-2025,3,Delivers satisfactory results with standard effort.,POSITIVE,0.9997913241386414
+E113,H1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E114,Q1-2025,1,Frequently demonstrates poor communication skills.,NEGATIVE,0.9997687935829163
+E114,Q2-2025,2,Rarely contributes ideas or suggestions in team settings.,NEGATIVE,0.9992477893829346
+E114,H1-2025,2,Improvement needed in meeting quality standards.,POSITIVE,0.9900850057601929
+E115,Q1-2025,2,Below expectations in several areas.,POSITIVE,0.981836199760437
+E115,Q2-2025,3,Adheres to processes but needs to improve adaptability.,NEGATIVE,0.9964370727539062
+E115,H1-2025,1,Disrupts team workflow due to unreliability.,NEGATIVE,0.9997292160987854
+E116,Q1-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E116,Q2-2025,1,Lacks initiative and often misses deadlines.,NEGATIVE,0.9997729659080505
+E116,H1-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E117,Q1-2025,2,Needs to improve communication with peers.,NEGATIVE,0.9984373450279236
+E117,Q2-2025,4,Often contributes helpful suggestions in team discussions.,POSITIVE,0.9984320998191833
+E117,H1-2025,5,Consistently exceeds expectations in all areas.,POSITIVE,0.9997255206108093
+E118,Q1-2025,5,Shows exceptional performance and reliability.,POSITIVE,0.9998408555984497
+E118,Q2-2025,1,Frequently demonstrates poor communication skills.,NEGATIVE,0.9997687935829163
+E118,H1-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E119,Q1-2025,2,Rarely contributes ideas or suggestions in team settings.,NEGATIVE,0.9992477893829346
+E119,Q2-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E119,H1-2025,1,Lacks initiative and often misses deadlines.,NEGATIVE,0.9997729659080505
+E120,Q1-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E120,Q2-2025,5,Consistently exceeds expectations in all areas.,POSITIVE,0.9997255206108093
+E120,H1-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E121,Q1-2025,2,Improvement needed in meeting quality standards.,POSITIVE,0.9900850057601929
+E121,Q2-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E121,H1-2025,4,Meets deadlines with consistent quality and focus.,POSITIVE,0.9998295307159424
+E122,Q1-2025,5,Excels in teamwork and problem-solving.,POSITIVE,0.9998550415039062
+E122,Q2-2025,2,Needs to improve communication with peers.,NEGATIVE,0.9984373450279236
+E122,H1-2025,1,Fails to act on feedback or show improvement.,NEGATIVE,0.9997685551643372
+E123,Q1-2025,1,Frequently demonstrates poor communication skills.,NEGATIVE,0.9997687935829163
+E123,Q2-2025,5,Communicates clearly and influences team success.,POSITIVE,0.9997870326042175
+E123,H1-2025,5,Demonstrates outstanding leadership and initiative.,POSITIVE,0.9998492002487183
+E124,Q1-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E124,Q2-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E124,H1-2025,2,Below expectations in several areas.,POSITIVE,0.981836199760437
+E125,Q1-2025,5,Shows exceptional performance and reliability.,POSITIVE,0.9998408555984497
+E125,Q2-2025,5,Drives innovation and continuously seeks improvement.,POSITIVE,0.9987931251525879
+E125,H1-2025,4,Engaged in work and actively supports team success.,POSITIVE,0.999840497970581
+E126,Q1-2025,5,Communicates clearly and influences team success.,POSITIVE,0.9997870326042175
+E126,Q2-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E126,H1-2025,1,Underperforming in key areas of responsibility.,NEGATIVE,0.9771788120269775
+E127,Q1-2025,2,Needs to improve communication with peers.,NEGATIVE,0.9984373450279236
+E127,Q2-2025,3,Punctual and dependable but lacks initiative.,NEGATIVE,0.9996110796928406
+E127,H1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E128,Q1-2025,2,Needs frequent reminders to stay on track.,NEGATIVE,0.994293749332428
+E128,Q2-2025,2,Lacks confidence in handling new responsibilities.,NEGATIVE,0.9997819066047668
+E128,H1-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E129,Q1-2025,5,Consistently exceeds expectations in all areas.,POSITIVE,0.9997255206108093
+E129,Q2-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E129,H1-2025,5,Exhibits a strong sense of ownership and accountability.,POSITIVE,0.9998077750205994
+E130,Q1-2025,4,Engaged in work and actively supports team success.,POSITIVE,0.999840497970581
+E130,Q2-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E130,H1-2025,5,Consistently exceeds expectations in all areas.,POSITIVE,0.9997255206108093
+E131,Q1-2025,4,Collaborates well and supports team objectives.,POSITIVE,0.999840497970581
+E131,Q2-2025,5,Exhibits a strong sense of ownership and accountability.,POSITIVE,0.9998077750205994
+E131,H1-2025,5,Consistently exceeds expectations in all areas.,POSITIVE,0.9997255206108093
+E132,Q1-2025,2,Performance has been inconsistent this period.,NEGATIVE,0.9976059198379517
+E132,Q2-2025,3,Adheres to processes but needs to improve adaptability.,NEGATIVE,0.9964370727539062
+E132,H1-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E133,Q1-2025,2,Needs to improve communication with peers.,NEGATIVE,0.9984373450279236
+E133,Q2-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E133,H1-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E134,Q1-2025,4,Demonstrates solid leadership potential.,POSITIVE,0.9998563528060913
+E134,Q2-2025,5,Continually delivers high-quality work ahead of deadlines.,POSITIVE,0.9998435974121094
+E134,H1-2025,1,Needs a performance improvement plan and close mentoring.,NEGATIVE,0.9979197382926941
+E135,Q1-2025,5,Shows exceptional performance and reliability.,POSITIVE,0.9998408555984497
+E135,Q2-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E135,H1-2025,2,Tends to avoid ownership of assigned work.,NEGATIVE,0.9993411898612976
+E136,Q1-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E136,Q2-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E136,H1-2025,2,Struggles with workload prioritization.,NEGATIVE,0.9971066117286682
+E137,Q1-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E137,Q2-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E137,H1-2025,1,Lacks initiative and often misses deadlines.,NEGATIVE,0.9997729659080505
+E138,Q1-2025,3,Occasionally misses details in deliverables.,NEGATIVE,0.9986318945884705
+E138,Q2-2025,4,Responds well to feedback and adapts quickly.,POSITIVE,0.9995354413986206
+E138,H1-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E139,Q1-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E139,Q2-2025,2,Improvement needed in meeting quality standards.,POSITIVE,0.9900850057601929
+E139,H1-2025,5,Demonstrates outstanding leadership and initiative.,POSITIVE,0.9998492002487183
+E140,Q1-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E140,Q2-2025,4,Consistently delivers quality work with minimal supervision.,POSITIVE,0.9995476603507996
+E140,H1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E141,Q1-2025,4,Engaged in work and actively supports team success.,POSITIVE,0.999840497970581
+E141,Q2-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E141,H1-2025,1,Underperforming in key areas of responsibility.,NEGATIVE,0.9771788120269775
+E142,Q1-2025,1,Frequently demonstrates poor communication skills.,NEGATIVE,0.9997687935829163
+E142,Q2-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E142,H1-2025,3,Delivers satisfactory results with standard effort.,POSITIVE,0.9997913241386414
+E143,Q1-2025,3,Delivers satisfactory results with standard effort.,POSITIVE,0.9997913241386414
+E143,Q2-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E143,H1-2025,4,Meets deadlines with consistent quality and focus.,POSITIVE,0.9998295307159424
+E144,Q1-2025,2,Improvement needed in meeting quality standards.,POSITIVE,0.9900850057601929
+E144,Q2-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E144,H1-2025,2,Needs to improve communication with peers.,NEGATIVE,0.9984373450279236
+E145,Q1-2025,3,Delivers satisfactory results with standard effort.,POSITIVE,0.9997913241386414
+E145,Q2-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E145,H1-2025,5,Communicates clearly and influences team success.,POSITIVE,0.9997870326042175
+E146,Q1-2025,1,Lacks initiative and often misses deadlines.,NEGATIVE,0.9997729659080505
+E146,Q2-2025,4,Consistently delivers quality work with minimal supervision.,POSITIVE,0.9995476603507996
+E146,H1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E147,Q1-2025,4,Shows strong communication and technical skills.,POSITIVE,0.9998594522476196
+E147,Q2-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E147,H1-2025,4,Collaborates well and supports team objectives.,POSITIVE,0.999840497970581
+E148,Q1-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E148,Q2-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E148,H1-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E149,Q1-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E149,Q2-2025,3,Occasionally misses details in deliverables.,NEGATIVE,0.9986318945884705
+E149,H1-2025,1,Fails to meet basic job expectations.,NEGATIVE,0.9997643828392029
+E150,Q1-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E150,Q2-2025,4,Shows strong communication and technical skills.,POSITIVE,0.9998594522476196
+E150,H1-2025,1,Underperforming in key areas of responsibility.,NEGATIVE,0.9771788120269775
+E151,Q1-2025,1,Requires close supervision and follow-ups.,NEGATIVE,0.9586246609687805
+E151,Q2-2025,2,Improvement needed in meeting quality standards.,POSITIVE,0.9900850057601929
+E151,H1-2025,2,Improvement needed in meeting quality standards.,POSITIVE,0.9900850057601929
+E152,Q1-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E152,Q2-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E152,H1-2025,4,Consistently delivers quality work with minimal supervision.,POSITIVE,0.9995476603507996
+E153,Q1-2025,5,Proactively identifies and solves complex issues.,POSITIVE,0.9995586276054382
+E153,Q2-2025,3,Needs occasional guidance on complex tasks.,NEGATIVE,0.9963207244873047
+E153,H1-2025,2,Tends to avoid ownership of assigned work.,NEGATIVE,0.9993411898612976
+E154,Q1-2025,3,Meets expectations in most areas.,POSITIVE,0.9985839128494263
+E154,Q2-2025,5,Communicates clearly and influences team success.,POSITIVE,0.9997870326042175
+E154,H1-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E155,Q1-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E155,Q2-2025,1,Needs a performance improvement plan and close mentoring.,NEGATIVE,0.9979197382926941
+E155,H1-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E156,Q1-2025,5,Continually delivers high-quality work ahead of deadlines.,POSITIVE,0.9998435974121094
+E156,Q2-2025,5,Communicates clearly and influences team success.,POSITIVE,0.9997870326042175
+E156,H1-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E157,Q1-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E157,Q2-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E157,H1-2025,3,Delivers satisfactory results with standard effort.,POSITIVE,0.9997913241386414
+E158,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E158,Q2-2025,3,Occasionally misses details in deliverables.,NEGATIVE,0.9986318945884705
+E158,H1-2025,4,Responds well to feedback and adapts quickly.,POSITIVE,0.9995354413986206
+E159,Q1-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E159,Q2-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E159,H1-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E160,Q1-2025,1,Disrupts team workflow due to unreliability.,NEGATIVE,0.9997292160987854
+E160,Q2-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E160,H1-2025,5,Communicates clearly and influences team success.,POSITIVE,0.9997870326042175
+E161,Q1-2025,4,Takes ownership of tasks and meets goals.,POSITIVE,0.9996492862701416
+E161,Q2-2025,1,Frequently demonstrates poor communication skills.,NEGATIVE,0.9997687935829163
+E161,H1-2025,4,Consistently delivers quality work with minimal supervision.,POSITIVE,0.9995476603507996
+E162,Q1-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E162,Q2-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E162,H1-2025,4,Demonstrates solid leadership potential.,POSITIVE,0.9998563528060913
+E163,Q1-2025,4,Often contributes helpful suggestions in team discussions.,POSITIVE,0.9984320998191833
+E163,Q2-2025,3,Good team player but lacks consistency under pressure.,NEGATIVE,0.9945498108863831
+E163,H1-2025,2,Performance has been inconsistent this period.,NEGATIVE,0.9976059198379517
+E164,Q1-2025,1,Fails to act on feedback or show improvement.,NEGATIVE,0.9997685551643372
+E164,Q2-2025,4,Frequently exceeds performance expectations.,POSITIVE,0.9985398054122925
+E164,H1-2025,3,Delivers satisfactory results with standard effort.,POSITIVE,0.9997913241386414
+E165,Q1-2025,3,Meets expectations in most areas.,POSITIVE,0.9985839128494263
+E165,Q2-2025,1,Needs a performance improvement plan and close mentoring.,NEGATIVE,0.9979197382926941
+E165,H1-2025,2,Needs to improve communication with peers.,NEGATIVE,0.9984373450279236
+E166,Q1-2025,2,Performance has been inconsistent this period.,NEGATIVE,0.9976059198379517
+E166,Q2-2025,2,Rarely contributes ideas or suggestions in team settings.,NEGATIVE,0.9992477893829346
+E166,H1-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E167,Q1-2025,2,Improvement needed in meeting quality standards.,POSITIVE,0.9900850057601929
+E167,Q2-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E167,H1-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E168,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E168,Q2-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E168,H1-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E169,Q1-2025,3,Good team player but lacks consistency under pressure.,NEGATIVE,0.9945498108863831
+E169,Q2-2025,3,Meets expectations in most areas.,POSITIVE,0.9985839128494263
+E169,H1-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E170,Q1-2025,1,Disrupts team workflow due to unreliability.,NEGATIVE,0.9997292160987854
+E170,Q2-2025,1,Lacks initiative and often misses deadlines.,NEGATIVE,0.9997729659080505
+E170,H1-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E171,Q1-2025,5,Proactively identifies and solves complex issues.,POSITIVE,0.9995586276054382
+E171,Q2-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E171,H1-2025,2,Struggles with workload prioritization.,NEGATIVE,0.9971066117286682
+E172,Q1-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E172,Q2-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E172,H1-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E173,Q1-2025,3,Occasionally misses details in deliverables.,NEGATIVE,0.9986318945884705
+E173,Q2-2025,4,Responds well to feedback and adapts quickly.,POSITIVE,0.9995354413986206
+E173,H1-2025,5,Continually delivers high-quality work ahead of deadlines.,POSITIVE,0.9998435974121094
+E174,Q1-2025,4,Very dependable and proactive.,POSITIVE,0.9997135996818542
+E174,Q2-2025,1,Does not show adequate engagement with tasks.,NEGATIVE,0.9997853636741638
+E174,H1-2025,3,Needs occasional guidance on complex tasks.,NEGATIVE,0.9963207244873047
+E175,Q1-2025,1,Needs a performance improvement plan and close mentoring.,NEGATIVE,0.9979197382926941
+E175,Q2-2025,1,Lacks initiative and often misses deadlines.,NEGATIVE,0.9997729659080505
+E175,H1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E176,Q1-2025,4,Responds well to feedback and adapts quickly.,POSITIVE,0.9995354413986206
+E176,Q2-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E176,H1-2025,2,Shows limited problem-solving initiative.,NEGATIVE,0.9997228980064392
+E177,Q1-2025,2,Rarely contributes ideas or suggestions in team settings.,NEGATIVE,0.9992477893829346
+E177,Q2-2025,3,Meets expectations in most areas.,POSITIVE,0.9985839128494263
+E177,H1-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E178,Q1-2025,5,Demonstrates outstanding leadership and initiative.,POSITIVE,0.9998492002487183
+E178,Q2-2025,3,Requires moderate support in planning and execution.,NEGATIVE,0.9524261951446533
+E178,H1-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E179,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E179,Q2-2025,3,Reliable performance with some room for improvement.,POSITIVE,0.8956242799758911
+E179,H1-2025,5,Demonstrates outstanding leadership and initiative.,POSITIVE,0.9998492002487183
+E180,Q1-2025,5,Trusted to handle critical and high-impact tasks independently.,POSITIVE,0.9969182014465332
+E180,Q2-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E180,H1-2025,1,Disrupts team workflow due to unreliability.,NEGATIVE,0.9997292160987854
+E181,Q1-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E181,Q2-2025,1,Frequently demonstrates poor communication skills.,NEGATIVE,0.9997687935829163
+E181,H1-2025,1,Fails to act on feedback or show improvement.,NEGATIVE,0.9997685551643372
+E182,Q1-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E182,Q2-2025,2,Rarely contributes ideas or suggestions in team settings.,NEGATIVE,0.9992477893829346
+E182,H1-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E183,Q1-2025,2,Often delays task completion and follow-through.,NEGATIVE,0.9991268515586853
+E183,Q2-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E183,H1-2025,2,Performance has been inconsistent this period.,NEGATIVE,0.9976059198379517
+E184,Q1-2025,2,Tends to avoid ownership of assigned work.,NEGATIVE,0.9993411898612976
+E184,Q2-2025,3,Adheres to processes but needs to improve adaptability.,NEGATIVE,0.9964370727539062
+E184,H1-2025,2,Lacks confidence in handling new responsibilities.,NEGATIVE,0.9997819066047668
+E185,Q1-2025,4,Demonstrates initiative and a willingness to take on new challenges.,POSITIVE,0.9998334646224976
+E185,Q2-2025,1,Often unaware of project goals or timelines.,NEGATIVE,0.9996992349624634
+E185,H1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E186,Q1-2025,5,Excels in teamwork and problem-solving.,POSITIVE,0.9998550415039062
+E186,Q2-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E186,H1-2025,4,Takes ownership of tasks and meets goals.,POSITIVE,0.9996492862701416
+E187,Q1-2025,4,Demonstrates solid leadership potential.,POSITIVE,0.9998563528060913
+E187,Q2-2025,3,Occasionally misses details in deliverables.,NEGATIVE,0.9986318945884705
+E187,H1-2025,1,Underperforming in key areas of responsibility.,NEGATIVE,0.9771788120269775
+E188,Q1-2025,4,Very dependable and proactive.,POSITIVE,0.9997135996818542
+E188,Q2-2025,4,Demonstrates solid leadership potential.,POSITIVE,0.9998563528060913
+E188,H1-2025,4,Meets deadlines with consistent quality and focus.,POSITIVE,0.9998295307159424
+E189,Q1-2025,2,Requires regular supervision and support.,POSITIVE,0.5447845458984375
+E189,Q2-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935
+E189,H1-2025,1,Lacks attention to detail and accuracy.,NEGATIVE,0.9997782111167908
+E190,Q1-2025,1,Requires close supervision and follow-ups.,NEGATIVE,0.9586246609687805
+E190,Q2-2025,2,Needs to improve communication with peers.,NEGATIVE,0.9984373450279236
+E190,H1-2025,4,Often contributes helpful suggestions in team discussions.,POSITIVE,0.9984320998191833
+E191,Q1-2025,5,Demonstrates outstanding leadership and initiative.,POSITIVE,0.9998492002487183
+E191,Q2-2025,2,Rarely contributes ideas or suggestions in team settings.,NEGATIVE,0.9992477893829346
+E191,H1-2025,1,Does not show adequate engagement with tasks.,NEGATIVE,0.9997853636741638
+E192,Q1-2025,3,Should focus on improving time management.,POSITIVE,0.5589098930358887
+E192,Q2-2025,2,Needs to improve communication with peers.,NEGATIVE,0.9984373450279236
+E192,H1-2025,4,Takes ownership of tasks and meets goals.,POSITIVE,0.9996492862701416
+E193,Q1-2025,5,Communicates clearly and influences team success.,POSITIVE,0.9997870326042175
+E193,Q2-2025,5,Exhibits a strong sense of ownership and accountability.,POSITIVE,0.9998077750205994
+E193,H1-2025,4,Engaged in work and actively supports team success.,POSITIVE,0.999840497970581
+E194,Q1-2025,1,Underperforming in key areas of responsibility.,NEGATIVE,0.9771788120269775
+E194,Q2-2025,1,Underperforming in key areas of responsibility.,NEGATIVE,0.9771788120269775
+E194,H1-2025,3,Participates in team discussions but rarely takes the lead.,NEGATIVE,0.9396817684173584
+E195,Q1-2025,5,Acts as a role model for peers across teams.,POSITIVE,0.9985266923904419
+E195,Q2-2025,1,Frequently demonstrates poor communication skills.,NEGATIVE,0.9997687935829163
+E195,H1-2025,4,Demonstrates solid leadership potential.,POSITIVE,0.9998563528060913
+E196,Q1-2025,2,Struggles with workload prioritization.,NEGATIVE,0.9971066117286682
+E196,Q2-2025,2,Lacks confidence in handling new responsibilities.,NEGATIVE,0.9997819066047668
+E196,H1-2025,5,Consistently exceeds expectations in all areas.,POSITIVE,0.9997255206108093
+E197,Q1-2025,4,Takes ownership of tasks and meets goals.,POSITIVE,0.9996492862701416
+E197,Q2-2025,2,Needs frequent reminders to stay on track.,NEGATIVE,0.994293749332428
+E197,H1-2025,4,Often contributes helpful suggestions in team discussions.,POSITIVE,0.9984320998191833
+E198,Q1-2025,3,Delivers satisfactory results with standard effort.,POSITIVE,0.9997913241386414
+E198,Q2-2025,3,Completes assigned tasks but lacks proactive engagement.,NEGATIVE,0.9990365505218506
+E198,H1-2025,5,Continually delivers high-quality work ahead of deadlines.,POSITIVE,0.9998435974121094
+E199,Q1-2025,1,Fails to meet basic job expectations.,NEGATIVE,0.9997643828392029
+E199,Q2-2025,3,Needs occasional guidance on complex tasks.,NEGATIVE,0.9963207244873047
+E199,H1-2025,1,Fails to meet basic job expectations.,NEGATIVE,0.9997643828392029
+E200,Q1-2025,5,Drives innovation and continuously seeks improvement.,POSITIVE,0.9987931251525879
+E200,Q2-2025,4,Meets deadlines with consistent quality and focus.,POSITIVE,0.9998295307159424
+E200,H1-2025,5,Frequently goes above and beyond role expectations.,POSITIVE,0.9976054430007935

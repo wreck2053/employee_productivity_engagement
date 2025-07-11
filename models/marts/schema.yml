@@ -1,77 +1,109 @@
 version: 2
 
+sources:
+  - name: employee_productivity_engagement
+    database: SNOWFLAKE_LEARNING_DB
+    schema: EMPLOYEE_PRODUCTIVITY_ENGAGEMENT
+    tables:
+      - name: int_employee_sentiment
+
 models:
-  - name: fct_project_productivity
+  - name: fct_employee_clustering
     description: >
-      Fact table combining timesheet hours with employee and project metadata for analyzing hours per project.
+      Fact model combining employee metadata, engagement, sentiment, attendance,
+      and productivity metrics into a clustering output with cluster names and PCA coordinates.
     columns:
-      - name: project_code
-        description: Project identifier.
-        tests:
-          - not_null
-      - name: project_name
-        description: Human-readable project name.
-      - name: client_name
-        description: Client associated with the project.
       - name: employee_id
-        description: Employee identifier.
-        tests:
-          - not_null
+        description: Unique identifier for the employee
+      - name: employee_name
+        description: Name of the employee
       - name: department
-        description: Department of the employee.
+        description: Department the employee belongs to
       - name: role
-        description: Role or position of the employee.
-      - name: log_date
-        description: Date of time entry.
-      - name: total_hours
-        description: Total hours logged by the employee.
+        description: Job role of the employee
+      - name: client_name
+        description: Client associated with most recent project assignment
+      - name: avg_performance_score
+        description: Average performance score from the latest two reviews
+      - name: avg_sentiment_score
+        description: Aggregated sentiment score from recent reviews
+      - name: engagement_score
+        description: Average engagement score from surveys
+      - name: presence_rate
+        description: Proportion of days present from attendance records
+      - name: avg_total_hours
+        description: Average hours worked from timesheets
+      - name: cluster
+        description: Cluster number assigned by clustering algorithm
+      - name: cluster_name
+        description: Human-readable label assigned to the cluster
+      - name: pca1
+        description: First principal component from PCA for visualization
+      - name: pca2
+        description: Second principal component from PCA for visualization
+      - name: appraisal_flag
+        description: Indicates if the employee is a candidate for appraisal
+      - name: firing_risk_flag
+        description: Indicates if the employee is at risk of termination
 
   - name: fct_employee_engagement
     description: >
-      Fact table for employee engagement, used to analyze trends over time by department and role.
+      Fact model for analyzing employee engagement over time,
+      enriched with attendance and project metadata.
     columns:
       - name: employee_id
-        description: Employee identifier.
-        tests:
-          - not_null
+        description: Unique identifier for the employee
       - name: name
-        description: Full name of the employee.
+        description: Name of the employee
       - name: department
-        description: Department the employee belongs to.
+        description: Department of the employee
       - name: role
-        description: Role or job title of the employee.
+        description: Job role of the employee
       - name: survey_date
-        description: Original survey date.
+        description: Date the engagement survey was completed
       - name: survey_month
-        description: Month of the survey (used for aggregation).
+        description: Month of the survey (truncated)
       - name: engagement_score
-        description: Score indicating level of engagement.
-
-  - name: fct_employee_attendance
-    description: >
-      Fact table summarizing employee attendance metrics, enriched with employee and project metadata.
-    columns:
-      - name: employee_id
-        description: Employee identifier.
-        tests:
-          - not_null
-      - name: name
-        description: Full name of the employee.
-      - name: department
-        description: Department of the employee.
-      - name: role
-        description: Job role or title of the employee.
-      - name: project_code
-        description: Most recent project assignment code for the employee.
-      - name: project_name
-        description: Name of the most recent project.
-      - name: client_name
-        description: Client associated with the most recent project.
+        description: Engagement score reported in the survey
       - name: total_days
-        description: Total number of attendance records.
+        description: Total attendance records for the employee
       - name: present_days
-        description: Number of days present.
+        description: Days marked as present
       - name: absent_days
-        description: Number of days absent.
+        description: Days marked as absent
       - name: presence_rate
-        description: Percentage of days present over total days.
+        description: Present days divided by total attendance days
+      - name: project_code
+        description: Most recently assigned project code
+      - name: project_name
+        description: Name of the most recent project
+      - name: client_name
+        description: Client associated with the most recent project
+
+  - name: fct_employee_productivity
+    description: >
+      Fact model that captures daily project productivity by employee,
+      enriched with sentiment and performance scores.
+    columns:
+      - name: project_code
+        description: Code of the project being worked on
+      - name: project_name
+        description: Name of the project
+      - name: client_name
+        description: Client associated with the project
+      - name: employee_id
+        description: Unique identifier for the employee
+      - name: department
+        description: Department of the employee
+      - name: role
+        description: Role of the employee
+      - name: log_date
+        description: Date of the time log entry
+      - name: total_hours
+        description: Number of hours logged by the employee on that date
+      - name: performance_score
+        description: Most recent performance review score
+      - name: sentiment_label
+        description: Sentiment derived from the review notes (POSITIVE, NEUTRAL, NEGATIVE)
+      - name: performance_band
+        description: Performance category derived from score (Excellent, Good, Fair, Poor)

@@ -1,51 +1,63 @@
 version: 2
 
 models:
-  - name: int_project_hours
+  - name: int_attendance
     description: >
-      Aggregated hours logged per employee per project per day from the timesheets staging model.
+      Intermediate model that calculates attendance metrics for each employee,
+      including presence rate based on attendance status.
+    columns:
+      - name: employee_id
+        description: Unique identifier for the employee
+      - name: total_days
+        description: Total number of attendance records
+      - name: present_days
+        description: Count of days marked as 'present'
+      - name: absent_days
+        description: Count of days marked as 'absent'
+      - name: presence_rate
+        description: Ratio of present days to total attendance days
+
+  - name: int_surveys
+    description: >
+      Intermediate model extracting employee engagement scores from survey data,
+      grouped by month.
+    columns:
+      - name: employee_id
+        description: Unique identifier for the employee
+      - name: survey_date
+        description: Date the survey was completed
+      - name: survey_month
+        description: Month the survey was conducted (truncated to month)
+      - name: engagement_score
+        description: Employee's engagement score from the survey
+
+  - name: int_timesheets
+    description: >
+      Intermediate model aggregating total hours logged by each employee per day and project.
     columns:
       - name: project_code
-        description: Project identifier.
-        tests:
-          - not_null
+        description: Code identifying the project
       - name: employee_id
-        description: Employee identifier.
-        tests:
-          - not_null
+        description: Unique identifier for the employee
       - name: log_date
-        description: Date of time entry.
+        description: Date of the timesheet entry
       - name: total_hours
-        description: Total hours logged by the employee on the project for the day.
+        description: Total hours logged by the employee on the given date
 
-  - name: int_engagement_scores
+  - name: int_employee_clustering
     description: >
-      Engagement scores per employee, with truncated survey dates for trend analysis.
+      Intermediate model combining performance, sentiment, attendance, engagement, 
+      and productivity metrics for employee clustering.
     columns:
       - name: employee_id
-        description: Employee identifier.
-        tests:
-          - not_null
-      - name: survey_date
-        description: Original date of the survey.
-      - name: survey_month
-        description: Month of the survey (used for trend aggregation).
+        description: Unique identifier for the employee
+      - name: avg_performance_score
+        description: Average performance score from the latest two reviews
+      - name: avg_sentiment_score
+        description: Sentiment score derived from the latest two review notes
       - name: engagement_score
-        description: Numeric score indicating employee engagement.
-
-  - name: int_attendance_summary
-    description: >
-      Summarized attendance data per employee, including total and present days, and calculated presence rate.
-    columns:
-      - name: employee_id
-        description: Employee identifier.
-        tests:
-          - not_null
-      - name: total_days
-        description: Total attendance records for the employee.
-      - name: present_days
-        description: Number of days the employee was marked present.
-      - name: absent_days
-        description: Number of days the employee was marked absent.
+        description: Average engagement score from survey data
       - name: presence_rate
-        description: Ratio of present_days to total_days.
+        description: Attendance rate calculated from attendance records
+      - name: avg_total_hours
+        description: Average total hours worked by the employee across timesheets

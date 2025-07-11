@@ -1,4 +1,4 @@
--- models/intermediate/int_attendance_summary.sql
+-- models/intermediate/int_attendance.sql
 
 with attendance as (
     select *
