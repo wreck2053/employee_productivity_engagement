@@ -1,0 +1,1 @@
+dbt run --select staging && python stretch_goal\employee_sentiment.py && dbt run --select intermediate && python stretch_goal\employee_clustering.py && dbt run --select marts
